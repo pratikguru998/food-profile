@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare foods — Maharashtrian Food Profile</title>
+<meta name="description" content="Calories, macros, vitamins and minerals of Maharashtrian foods — vegetables, fruits, seeds, nuts, grains and traditional recipes — on fixed, comparable scales.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍛</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="./"><span class="logo">म</span><span>Maharashtrian Food Profile<small>पोषण माहिती · nutrition at a glance</small></span></a>
+  <div class="head-actions">
+    <a class="btn primary" href="compare.html">Compare <span class="count" data-compare-count hidden>0</span></a>
+    <button class="btn" id="theme-toggle" aria-label="Toggle dark mode">◐</button>
+  </div>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="./">← All foods</a></div>
+  <h1 style="margin:6px 0 4px">Compare foods</h1>
+  <p class="muted" style="margin:0">Up to 4 foods side by side. All columns share the exact same axes.</p>
+  <div class="cmp-picker">
+    <input id="add" list="all-foods" placeholder="Add a food… (type a name)">
+    <datalist id="all-foods"></datalist>
+    <div class="seg-toggle" id="basis" role="group" aria-label="Basis">
+      <button data-mode="per100">Per 100 g</button><button data-mode="serving">Per serving</button>
+    </div>
+    <button class="btn" id="clear">Clear</button>
+  </div>
+  <div id="cmp"></div>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <p><b>About the numbers.</b> Values are per 100 g of edible portion, compiled from the Indian Food Composition Tables (IFCT 2017, NIN Hyderabad) and USDA FoodData Central. Recipe values are calculated from typical home ingredient quantities and cooked weights. Treat them as approximate reference values for comparison, not lab measurements or medical advice.</p>
+  <p>% daily need uses rounded ICMR-NIN 2020 adult RDAs. Photos from Wikimedia Commons — see <a href="images/CREDITS.md">credits</a>.</p>
+</div></footer>
+<script type="module" src="js/compare.js"></script>
+</body>
+</html>

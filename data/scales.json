@@ -1,0 +1,45 @@
+{
+  "_note": "Every chart reads its axis from here, never from the food itself, so all foods are drawn on identical scales.",
+  "modes": {
+    "per100": { "label": "per 100 g", "kcalMax": 900, "macroMax": 100, "macroTicks": [0, 25, 50, 75, 100] },
+    "serving": { "label": "per serving", "kcalMax": 800, "macroMax": 80, "macroTicks": [0, 20, 40, 60, 80] }
+  },
+  "kcalBands": [
+    { "upTo": 100, "label": "Low" },
+    { "upTo": 250, "label": "Moderate" },
+    { "upTo": 400, "label": "High" },
+    { "upTo": 9999, "label": "Very high" }
+  ],
+  "dvMax": 100,
+  "dvTicks": [0, 25, 50, 75, 100],
+  "badgeThresholds": { "high": 20, "source": 10 },
+  "macros": [
+    { "key": "protein", "label": "Protein", "unit": "g" },
+    { "key": "carbs", "label": "Carbs", "unit": "g" },
+    { "key": "fat", "label": "Fat", "unit": "g" },
+    { "key": "fibre", "label": "Fibre", "unit": "g" },
+    { "key": "sugar", "label": "Sugar", "unit": "g" }
+  ],
+  "_dvNote": "Approximate adult daily requirement, rounded from ICMR-NIN 2020 RDAs (sedentary adult). Sodium is an upper limit, not a target.",
+  "vitamins": [
+    { "key": "vitA", "label": "Vitamin A", "unit": "µg", "dv": 900 },
+    { "key": "vitC", "label": "Vitamin C", "unit": "mg", "dv": 80 },
+    { "key": "b1", "label": "B1 Thiamine", "unit": "mg", "dv": 1.4 },
+    { "key": "b2", "label": "B2 Riboflavin", "unit": "mg", "dv": 2.0 },
+    { "key": "b3", "label": "B3 Niacin", "unit": "mg", "dv": 14 },
+    { "key": "b6", "label": "B6", "unit": "mg", "dv": 1.9 },
+    { "key": "folate", "label": "Folate (B9)", "unit": "µg", "dv": 300 },
+    { "key": "vitE", "label": "Vitamin E", "unit": "mg", "dv": 7.5 },
+    { "key": "vitK", "label": "Vitamin K", "unit": "µg", "dv": 55 }
+  ],
+  "minerals": [
+    { "key": "calcium", "label": "Calcium", "unit": "mg", "dv": 1000 },
+    { "key": "iron", "label": "Iron", "unit": "mg", "dv": 19 },
+    { "key": "magnesium", "label": "Magnesium", "unit": "mg", "dv": 400 },
+    { "key": "potassium", "label": "Potassium", "unit": "mg", "dv": 3500 },
+    { "key": "zinc", "label": "Zinc", "unit": "mg", "dv": 15 },
+    { "key": "phosphorus", "label": "Phosphorus", "unit": "mg", "dv": 1000 },
+    { "key": "sodium", "label": "Sodium (limit)", "unit": "mg", "dv": 2000, "limit": true }
+  ],
+  "reference": { "kcal": 2000, "protein": 50, "fibre": 30, "sugar": 25 }
+}

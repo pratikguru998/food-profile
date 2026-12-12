@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maharashtrian Food Profile — calories & nutrition</title>
+<meta name="description" content="Calories, macros, vitamins and minerals of Maharashtrian foods — vegetables, fruits, seeds, nuts, grains and traditional recipes — on fixed, comparable scales.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍛</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="./"><span class="logo">म</span><span>Maharashtrian Food Profile<small>पोषण माहिती · nutrition at a glance</small></span></a>
+  <div class="head-actions">
+    <a class="btn primary" href="compare.html">Compare <span class="count" data-compare-count hidden>0</span></a>
+    <button class="btn" id="theme-toggle" aria-label="Toggle dark mode">◐</button>
+  </div>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>What's in your <span>thali</span>?</h1>
+    <p>Calories, protein, vitamins and minerals for the vegetables, fruits, seeds, grains and recipes of Maharashtra. Every chart uses the same fixed scale, so any two foods can be compared at a glance.</p>
+  </section>
+  <div class="toolbar">
+    <label class="search"><span class="sr-only" hidden>Search</span><input id="q" type="search" placeholder="Search in English or मराठी — e.g. methi, पोहे, misal" autocomplete="off"></label>
+    <select id="sort" aria-label="Sort by">
+      <option value="default">Sort: category order</option>
+      <option value="kcal-asc">Calories: low → high</option>
+      <option value="kcal-desc">Calories: high → low</option>
+      <option value="protein">Most protein</option>
+      <option value="fibre">Most fibre</option>
+      <option value="iron">Most iron</option>
+      <option value="calcium">Most calcium</option>
+      <option value="vitC">Most vitamin C</option>
+      <option value="name">Name A–Z</option>
+    </select>
+  </div>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Categories"></nav>
+  <div class="chips" id="chips" aria-label="Filters"></div>
+  <div class="keybar" aria-hidden="true">
+    <span>Card bar = what 100 g is made of:</span>
+    <span><i class="key key-protein"></i>Protein</span><span><i class="key key-carbs"></i>Carbs</span><span><i class="key key-fat"></i>Fat</span><span><i class="key key-other"></i>Water & other</span>
+    <span><i class="key key-kcal"></i>kcal on a fixed 0–900 scale</span>
+  </div>
+  <div id="list"></div>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <p><b>About the numbers.</b> Values are per 100 g of edible portion, compiled from the Indian Food Composition Tables (IFCT 2017, NIN Hyderabad) and USDA FoodData Central. Recipe values are calculated from typical home ingredient quantities and cooked weights. Treat them as approximate reference values for comparison, not lab measurements or medical advice.</p>
+  <p>% daily need uses rounded ICMR-NIN 2020 adult RDAs. Photos from Wikimedia Commons — see <a href="images/CREDITS.md">credits</a>.</p>
+</div></footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
