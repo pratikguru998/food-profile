@@ -19,6 +19,7 @@ Each scale is defined once in [`data/scales.json`](data/scales.json). No chart e
 - `index.html`: browse by category, search in English or Marathi, filter (vegan, upvas, Jain-friendly, high protein…), sort by calories or nutrients.
 - `food.html?id=kanda-pohe`: full profile with photo, all charts, a per-100 g or per-serving toggle, ingredients for recipes, and a table of every value.
 - `compare.html?ids=kaju,dudhi`: up to 4 foods side by side on identical axes.
+- `plot.html`: scatter chart. Pick any nutrient (or protein/fibre per 100 kcal, glycaemic index) for the X and Y axes, add foods by name or whole category, or click grey dots. Axes are fixed across all foods by default, or can fit the selection. The URL saves the chart, so it can be shared.
 
 ## Data
 

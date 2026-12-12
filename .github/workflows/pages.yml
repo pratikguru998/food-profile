@@ -32,7 +32,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir _site
-          cp -r index.html food.html compare.html css js data images _site/
+          cp -r index.html food.html compare.html plot.html css js data images _site/
           rm -rf _site/data/src
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5

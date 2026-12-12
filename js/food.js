@@ -4,7 +4,7 @@ import { kcalGauge, macroBars, energyDonut, dvBars, badges, initTooltips } from 
 initChrome();
 initTooltips();
 
-const { categories, scales, byId } = await loadData();
+const { categories, scales, byId, foods } = await loadData();
 const $root = document.getElementById('profile');
 const id = new URLSearchParams(location.search).get('id');
 const food = byId.get(id);
@@ -58,6 +58,7 @@ function render(mode) {
           <button data-mode="serving" aria-pressed="${mode === 'serving'}">Per serving (${fmt(f.serving.grams)} g)</button>
         </div>
         <button class="btn" id="cmp-btn" aria-pressed="${inCmp}">${inCmp ? '✓ In compare' : '+ Add to compare'}</button>
+        <a class="btn" href="plot.html?x=kcal&y=protein&ids=${[f.id, ...foods.filter((o) => o.subcategory === f.subcategory && o.id !== f.id).slice(0, 11).map((o) => o.id)].join(',')}">Plot vs ${esc(f.subcategory.toLowerCase())}</a>
       </div>
       <section class="panel" style="margin-top:6px">
         <h2>Calories <small>${scales.modes[mode].label}</small></h2>
