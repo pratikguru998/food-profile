@@ -246,3 +246,5 @@ details.table-view summary { cursor: pointer; color: var(--text-2); font-size: .
 .cmp-col .axis span:not(:first-child):not(:last-child) { display: none; }
 .cmp-col .gauge-head { min-height: 64px; align-content: flex-start; }
 .cmp-col .band { margin-left: 0; }
+
+.rank-note { font-size: .78rem; color: var(--accent); font-weight: 600; }

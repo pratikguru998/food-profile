@@ -28,14 +28,17 @@ const byId = new Map();
 const foods = [];
 const errors = [];
 
-function autoTags(n, flags) {
+function autoTags(n, flags, servingG) {
   const t = [];
   const nonVeg = flags.includes('n');
   t.push(nonVeg ? 'non-veg' : 'vegetarian');
   if (!nonVeg && !flags.includes('d')) t.push('vegan');
   if (!nonVeg && flags.includes('u')) t.push('upvas');
   if (!nonVeg && !flags.includes('r')) t.push('jain');
-  if (n.protein >= 10 || (n.kcal > 0 && (n.protein * 4) / n.kcal >= 0.2 && n.protein >= 3)) t.push('high-protein');
+  // High protein: a protein-dense food (≥10 g per 100 g with ≥18% of calories from protein),
+  // or a dish whose normal serving gives ≥10 g of protein.
+  const proteinShare = n.kcal > 0 ? (n.protein * 4) / n.kcal : 0;
+  if ((n.protein >= 10 && proteinShare >= 0.18) || (n.protein * servingG) / 100 >= 10) t.push('high-protein');
   if (n.fibre >= 6) t.push('high-fibre');
   if (n.kcal <= 50) t.push('low-calorie');
   return t;
@@ -49,7 +52,7 @@ function addRaw(row, category, hidden = false) {
   const item = {
     id, name, marathiName, category, subcategory,
     serving: { label: servingLabel, grams: servingG },
-    nutrients, gi, flags, tags: autoTags(nutrients, flags),
+    nutrients, gi, flags, tags: autoTags(nutrients, flags, servingG),
     source: 'IFCT 2017 / USDA FDC (approx.)',
     search, hidden,
   };
@@ -79,7 +82,7 @@ for (const [id, name, marathiName, subcategory, servingLabel, servingG, yieldG, 
   const item = {
     id, name, marathiName, category: 'recipes', subcategory,
     serving: { label: servingLabel, grams: servingG },
-    nutrients, gi: null, flags, tags: autoTags(nutrients, flags),
+    nutrients, gi: null, flags, tags: autoTags(nutrients, flags, servingG),
     source: 'Computed from ingredients (IFCT 2017 / USDA FDC)',
     description,
     batch: { yieldG, rawWeightG: Math.round(rawWeight) },

@@ -179,5 +179,5 @@ export const nonVeg = [
   ['surmai','Kingfish (Surmai)','सुरमई','Fish & seafood','1 slice (100 g)',100,'n',[105,20.3,0,2.0,0,0,32,1.8,32,435,0.5,158,248,218,1.6,0.1,0.48,8.4,0.44,9,1.0,0],null,'king mackerel fish steaks'],
   ['kolambi','Prawns (Kolambi)','कोळंबी','Fish & seafood','100 g raw, peeled',100,'n',[85,20.1,0,0.5,0,0,64,0.2,22,113,1.1,148,214,0,0,0.02,0.02,2.7,0.16,19,1.3,0],null,'raw prawns peeled'],
   ['whole-egg','Whole egg','अंडे','Eggs','1 egg (50 g)',50,'n',[143,12.6,0.7,9.5,0,0.4,56,1.8,12,138,1.3,142,198,160,0,0.04,0.46,0.1,0.17,47,1.1,0.3],null,'chicken eggs'],
-  ['egg-white','Egg white','अंड्याचा पांढरा भाग','Eggs','1 egg white (33 g)',33,'n',[52,10.9,0.7,0.2,0,0.7,7,0.1,11,163,0.0,166,15,0,0,0.0,0.44,0.1,0.0,4,0,0],null,'egg white albumen'],
+  ['egg-white','Egg white','अंड्याचा पांढरा भाग','Eggs','2 egg whites (66 g)',66,'n',[52,10.9,0.7,0.2,0,0.7,7,0.1,11,163,0.0,166,15,0,0,0.0,0.44,0.1,0.0,4,0,0],null,'egg white albumen'],
 ];

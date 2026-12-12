@@ -47,8 +47,25 @@ function sorted(list) {
   if (s === 'kcal-desc') return [...list].sort(by('kcal'));
   if (s === 'name') return [...list].sort((a, b) => a.name.localeCompare(b.name));
   if (['protein', 'fibre', 'iron', 'calcium', 'vitC'].includes(s)) return [...list].sort(by(s));
+  if (s in RANK) return [...list].sort((a, b) => RANK[s].value(b) - RANK[s].value(a) || b.nutrients.protein - a.nutrients.protein);
   return list;
 }
+
+// Derived rankings, shown on each card while active.
+const RANK = {
+  'protein-kcal': {
+    // Foods giving under 5 g protein per serving rank after real protein sources.
+    value: (f) => {
+      const perKcal = f.nutrients.kcal > 0 ? (f.nutrients.protein / f.nutrients.kcal) * 100 : 0;
+      return (f.nutrients.protein * f.serving.grams) / 100 >= 5 ? perKcal : perKcal - 1000;
+    },
+    label: (f) => `${fmt(f.nutrients.kcal > 0 ? (f.nutrients.protein / f.nutrients.kcal) * 100 : 0)} g protein per 100 kcal`,
+  },
+  'protein-serving': {
+    value: (f) => (f.nutrients.protein * f.serving.grams) / 100,
+    label: (f, v) => `${fmt(v)} g protein in ${f.serving.label}`,
+  },
+};
 
 function card(f) {
   const inCmp = getCompare().includes(f.id);
@@ -60,6 +77,7 @@ function card(f) {
       <div class="card-title">${esc(f.name)}<small>${esc(f.marathiName)}</small></div>
       ${miniProfile(f, scales)}
       <div class="card-stats"><span><b>${fmt(n.kcal)}</b> kcal</span><span>P ${fmt(n.protein)} g</span><span>Fib ${fmt(n.fibre)} g</span></div>
+      ${RANK[state.sort] ? `<div class="rank-note">${esc(RANK[state.sort].label(f, RANK[state.sort].value(f)))}</div>` : ''}
     </div>
   </a>`;
 }
@@ -80,7 +98,7 @@ function render() {
           <div class="grid">${items.filter((f) => f.subcategory === s).map(card).join('')}</div>`).join('')}</section>`;
     }).join('');
   } else {
-    $list.innerHTML = `<div class="section-title"><h2>${list.length} foods</h2><span>${esc($sort.selectedOptions[0].text)} · per 100 g</span></div>
+    $list.innerHTML = `<div class="section-title"><h2>${list.length} foods</h2><span>${esc($sort.selectedOptions[0].text)}${RANK[state.sort] ? '' : ' · values per 100 g'}</span></div>
       <div class="grid">${sorted(list).map(card).join('')}</div>`;
   }
 }
