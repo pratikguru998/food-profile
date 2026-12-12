@@ -19,6 +19,7 @@ All photos are from Wikimedia Commons under the licences listed. Thumbnails resi
 | Almonds | [File:Almonds 1.jpg](https://commons.wikimedia.org/wiki/File:Almonds_1.jpg) | Loadmaster (David R. Tribble This image was made by Loadmaster (David R. Tribble). Email the author: David R. Tribble Also see my personal gallery at Google Photos | CC BY-SA 3.0 |
 | Pearl millet (Bajri) | [File:Grain millet, early grain fill, Tifton, 7-3-02.jpg](https://commons.wikimedia.org/wiki/File:Grain_millet,_early_grain_fill,_Tifton,_7-3-02.jpg) | Unknown author | Public domain |
 | Bajri Bhakri | [File:Bhakri 2.jpg](https://commons.wikimedia.org/wiki/File:Bhakri_2.jpg) | Hemal0105 | CC BY-SA 4.0 |
+| Indian mackerel (Bangda) | [File:The Indian Mackerel.jpg](https://commons.wikimedia.org/wiki/File:The_Indian_Mackerel.jpg) | Shirs96 | CC BY-SA 4.0 |
 | Basundi | [File:Basundi in Maharashtrian style.jpg](https://commons.wikimedia.org/wiki/File:Basundi_in_Maharashtrian_style.jpg) | Wefffrrr | CC BY-SA 4.0 |
 | Potato | [File:Potatoes for sale in a market in France.jpg](https://commons.wikimedia.org/wiki/File:Potatoes_for_sale_in_a_market_in_France.jpg) | FrogsLegs71 | CC BY-SA 3.0 |
 | Batata Bhaji (dry) | [File:Batata bhaji and chai-Pune-Maharashtra.jpg](https://commons.wikimedia.org/wiki/File:Batata_bhaji_and_chai-Pune-Maharashtra.jpg) | Wattamwarsamiksha | CC BY-SA 4.0 |
@@ -36,6 +37,8 @@ All photos are from Wikimedia Commons under the licences listed. Thumbnails resi
 | Cowpea (Chawli) | [File:Black-eyed peas close up.jpg](https://commons.wikimedia.org/wiki/File:Black-eyed_peas_close_up.jpg) | Jud McCranie | CC BY-SA 4.0 |
 | Amaranth leaves (red) | [File:Amaranthus tricolor (Joseph's coat) (SaatPilot).jpg](https://commons.wikimedia.org/wiki/File:Amaranthus_tricolor_(Joseph%27s_coat)_(SaatPilot).jpg) | Steffen Bauer (www.saatpilot.de) | CC BY 4.0 |
 | Chia seeds | [File:Semillas de Chía.jpg](https://commons.wikimedia.org/wiki/File:Semillas_de_Ch%C3%ADa.jpg) | Magister Mathematicae | CC BY-SA 3.0 |
+| Chicken breast (skinless) | [File:CHICKEN BREAST.jpg](https://commons.wikimedia.org/wiki/File:CHICKEN_BREAST.jpg) | MrBeastRapper | CC BY-SA 4.0 |
+| Chicken curry cut (with skin) | [File:Fresh Raw Chicken Parts on Display.jpg](https://commons.wikimedia.org/wiki/File:Fresh_Raw_Chicken_Parts_on_Display.jpg) | PAULIX04 | CC BY-SA 4.0 |
 | Sapota (Chikoo) | [File:Sapodilla cut open inside flesh.jpg](https://commons.wikimedia.org/wiki/File:Sapodilla_cut_open_inside_flesh.jpg) | Zenyrgarden | CC BY-SA 4.0 |
 | Tamarind (pulp) | [File:Tamarind pods.JPG](https://commons.wikimedia.org/wiki/File:Tamarind_pods.JPG) | Wicki | Public domain |
 | Chirote | [File:Chiroti.jpg](https://commons.wikimedia.org/wiki/File:Chiroti.jpg) | Tinkesh | CC BY-SA 4.0 |
@@ -45,6 +48,7 @@ All photos are from Wikimedia Commons under the licences listed. Thumbnails resi
 | Grapes (Nashik) | [File:Grapes, Rostov-on-Don, Russia.jpg](https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg) | Vyacheslav Argenberg | CC BY 4.0 |
 | Milk (cow, full fat) | [File:Glass of Milk (33657535532).jpg](https://commons.wikimedia.org/wiki/File:Glass_of_Milk_(33657535532).jpg) | NIAID | CC BY 2.0 |
 | Bottle gourd | [File:Fresh Bottle Gourd (Lauki) from Home Garden.jpg](https://commons.wikimedia.org/wiki/File:Fresh_Bottle_Gourd_(Lauki)_from_Home_Garden.jpg) | MohitSinghRazput | CC BY-SA 4.0 |
+| Egg white | [File:Bowl of egg whites.jpg](https://commons.wikimedia.org/wiki/File:Bowl_of_egg_whites.jpg) | Douglas P Perkins | CC BY-SA 3.0 |
 | French beans | [File:Four Different Varieties of Green Beans (Phaseolus vulgaris).jpg](https://commons.wikimedia.org/wiki/File:Four_Different_Varieties_of_Green_Beans_(Phaseolus_vulgaris).jpg) | Christopher Franz | CC BY-SA 4.0 |
 | Whole wheat flour (Atta) | [File:Whole wheat grain flour being scooped.jpg](https://commons.wikimedia.org/wiki/File:Whole_wheat_grain_flour_being_scooped.jpg) | Margaret Hoogstrate | CC BY 3.0 |
 | Carrot | [File:Vegetable-Carrot-Bundle-wStalks.jpg](https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg) | Evan-Amos | Public domain |
@@ -86,6 +90,7 @@ All photos are from Wikimedia Commons under the licences listed. Thumbnails resi
 | Cabbage | [File:Savooi voor halogeenlamp.JPG](https://commons.wikimedia.org/wiki/File:Savooi_voor_halogeenlamp.JPG) | Nieuw | CC BY-SA 3.0 |
 | Kokum (fresh) | [File:Garcinia indica fruit Kokum Seeds.jpg](https://commons.wikimedia.org/wiki/File:Garcinia_indica_fruit_Kokum_Seeds.jpg) | Phadke09 | CC BY-SA 4.0 |
 | Kokum Sarbat | [File:Garcinia indica - fruits, seeds, pulp and rinds.jpg](https://commons.wikimedia.org/wiki/File:Garcinia_indica_-_fruits,_seeds,_pulp_and_rinds.jpg) | Subray Hegde | CC BY 1.0 |
+| Prawns (Kolambi) | [File:Prawn raw cleaned 2021.jpg](https://commons.wikimedia.org/wiki/File:Prawn_raw_cleaned_2021.jpg) | Vis M | CC BY-SA 4.0 |
 | Kakdi Koshimbir | [File:Cucumber-raita.jpg](https://commons.wikimedia.org/wiki/File:Cucumber-raita.jpg) | Sonia Goyal | CC BY-SA 2.0 |
 | Coriander leaves | [File:Bunches of coriander leaves.jpg](https://commons.wikimedia.org/wiki/File:Bunches_of_coriander_leaves.jpg) | Kpsudeep | CC BY-SA 4.0 |
 | Kothimbir Vadi | [File:Kothimbir vadi.JPG](https://commons.wikimedia.org/wiki/File:Kothimbir_vadi.JPG) | सदस्य:वि.नरसीकर | CC BY-SA 4.0 |
@@ -115,6 +120,7 @@ All photos are from Wikimedia Commons under the licences listed. Thumbnails resi
 | Moringa leaves | [File:Kalamunggay (Moringa oleifera), Philippines.jpg](https://commons.wikimedia.org/wiki/File:Kalamunggay_(Moringa_oleifera),_Philippines.jpg) | Obsidian Soul | CC0 |
 | Sweet lime | [File:Sweet limes of Salem.jpg](https://commons.wikimedia.org/wiki/File:Sweet_limes_of_Salem.jpg) | Thamizhpparithi Maari | CC BY-SA 4.0 |
 | Radish | [File:Different kinds of White Radish.png](https://commons.wikimedia.org/wiki/File:Different_kinds_of_White_Radish.png) | KimYunmi | CC BY-SA 4.0 |
+| Mutton (goat meat) | [File:Chicken and Mutton meat.jpg](https://commons.wikimedia.org/wiki/File:Chicken_and_Mutton_meat.jpg) | Jiwan JK | CC BY-SA 4.0 |
 | Finger millet (Ragi/Nachni) | [File:Food grain finger millet.jpg](https://commons.wikimedia.org/wiki/File:Food_grain_finger_millet.jpg) | Sengai Podhuvan | CC BY-SA 3.0 |
 | Nachni Bhakri | [File:Ragi roti.jpg](https://commons.wikimedia.org/wiki/File:Ragi_roti.jpg) | Medhi jyoti | CC BY-SA 4.0 |
 | Fresh coconut | [File:Grated Coconut - Howrah 2013-10-18 3541.JPG](https://commons.wikimedia.org/wiki/File:Grated_Coconut_-_Howrah_2013-10-18_3541.JPG) | Biswarup Ganguly | CC BY 3.0 |
@@ -123,6 +129,7 @@ All photos are from Wikimedia Commons under the licences listed. Thumbnails resi
 | Spinach | [File:Fresh Spinach leaves.jpg](https://commons.wikimedia.org/wiki/File:Fresh_Spinach_leaves.jpg) | Charipearl | CC BY-SA 4.0 |
 | Paneer | [File:Panir Paneer Indian cheese fresh.jpg](https://commons.wikimedia.org/wiki/File:Panir_Paneer_Indian_cheese_fresh.jpg) | Sonja Pauen - Stanhopea | CC BY 2.0 de |
 | Papaya | [File:Papaya cut half.jpg](https://commons.wikimedia.org/wiki/File:Papaya_cut_half.jpg) | Maksym Kozlenko | CC BY-SA 4.0 |
+| Pomfret (Paplet) | [File:Pomfret white.JPG](https://commons.wikimedia.org/wiki/File:Pomfret_white.JPG) | Noblevmy at Malayalam Wikipedia | CC BY 3.0 |
 | Pav Bhaji (bhaji + 2 pav) | [File:Bambayya Pav bhaji.jpg](https://commons.wikimedia.org/wiki/File:Bambayya_Pav_bhaji.jpg) | Rupali Banarase | CC BY-SA 4.0 |
 | Guava | [File:Guava pink fruit.jpg](https://commons.wikimedia.org/wiki/File:Guava_pink_fruit.jpg) | Ivar Leidus | CC BY-SA 4.0 |
 | Jackfruit | [File:The jackfruit is holding on to the tree.jpg](https://commons.wikimedia.org/wiki/File:The_jackfruit_is_holding_on_to_the_tree.jpg) | This work was made by Tushar Hossain and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Tushar Hossain as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks! | CC BY-SA 4.0 |
@@ -138,6 +145,7 @@ All photos are from Wikimedia Commons under the licences listed. Thumbnails resi
 | Kidney beans (Rajma) | [File:Red Speckled Kidney Beans.jpg](https://commons.wikimedia.org/wiki/File:Red_Speckled_Kidney_Beans.jpg) | Sanjay Acharya | CC BY-SA 4.0 |
 | Sweet potato | [File:Raw sweet potato.jpg](https://commons.wikimedia.org/wiki/File:Raw_sweet_potato.jpg) | Fumikas Sagisavas | CC0 |
 | Semolina (Rava/Sooji) | [File:Sa semolina far.jpg](https://commons.wikimedia.org/wiki/File:Sa_semolina_far.jpg) | Sanjay ach | CC BY-SA 3.0 |
+| Wheat Roti (Phulka, no oil) | [File:Wheat Roti 2.jpg](https://commons.wikimedia.org/wiki/File:Wheat_Roti_2.jpg) | Yakshitha | CC BY-SA 4.0 |
 | Sago pearls | [File:Tapioca Sago-Sabudana-India.jpg](https://commons.wikimedia.org/wiki/File:Tapioca_Sago-Sabudana-India.jpg) | Gopal sabu | CC BY-SA 4.0 |
 | Sabudana Khichdi | [File:Sabudana Khichdi with Sweet curd.JPG](https://commons.wikimedia.org/wiki/File:Sabudana_Khichdi_with_Sweet_curd.JPG) | Dheerajk88 | CC BY-SA 4.0 |
 | Sabudana Vada | [File:Sabudana vada.JPG](https://commons.wikimedia.org/wiki/File:Sabudana_vada.JPG) | Archana Joshi | CC BY-SA 4.0 |
@@ -158,6 +166,7 @@ All photos are from Wikimedia Commons under the licences listed. Thumbnails resi
 | Strawberry (Mahabaleshwar) | [File:Still life with strawberries in a crystal bowl.jpg](https://commons.wikimedia.org/wiki/File:Still_life_with_strawberries_in_a_crystal_bowl.jpg) | W.carter | CC BY-SA 4.0 |
 | Sunflower seeds | [File:Sunflower Seeds Kaldari.jpg](https://commons.wikimedia.org/wiki/File:Sunflower_Seeds_Kaldari.jpg) | Kaldari | Public domain |
 | Elephant foot yam | [File:Elephant foot yam.jpg](https://commons.wikimedia.org/wiki/File:Elephant_foot_yam.jpg) | Aravind Sivaraj | CC BY-SA 3.0 |
+| Kingfish (Surmai) | [File:Surmai Fish.JPG](https://commons.wikimedia.org/wiki/File:Surmai_Fish.JPG) | Miansari66 | Public domain |
 | Buttermilk (Taak) | [File:Mint lassi.jpg](https://commons.wikimedia.org/wiki/File:Mint_lassi.jpg) | Nitin | CC BY-SA 2.0 |
 | Rice (Indrayani/Ambemohar, raw) | [File:Plain white rice-min-min.jpg](https://commons.wikimedia.org/wiki/File:Plain_white_rice-min-min.jpg) | Sum overseas | CC BY-SA 4.0 |
 | Watermelon | [File:Slices of watermelon.jpg](https://commons.wikimedia.org/wiki/File:Slices_of_watermelon.jpg) | Funmoring46 | CC BY-SA 4.0 |
@@ -177,4 +186,5 @@ All photos are from Wikimedia Commons under the licences listed. Thumbnails resi
 | Barnyard millet (Bhagar) | [File:Echinochloa frumentacea.jpg](https://commons.wikimedia.org/wiki/File:Echinochloa_frumentacea.jpg) | James Schnable | CC BY-SA 4.0 |
 | Varan (plain tur dal) | [File:Varan Bhat.jpg](https://commons.wikimedia.org/wiki/File:Varan_Bhat.jpg) | Kashmira3091 | CC BY-SA 4.0 |
 | Dried white peas (Vatana) | [File:Ghugni of West Bengal, made from dry white peas.jpg](https://commons.wikimedia.org/wiki/File:Ghugni_of_West_Bengal,_made_from_dry_white_peas.jpg) | Billjones94 | CC BY-SA 4.0 |
+| Whole egg | [File:Brown chicken eggs (1).jpg](https://commons.wikimedia.org/wiki/File:Brown_chicken_eggs_(1).jpg) | Justus Blümer from Deutschland | CC BY 2.0 |
 | Zunka | [File:Jhunka Bhakri Marathi Food by Dr. Raju Kasambe DSCN0221 (8).jpg](https://commons.wikimedia.org/wiki/File:Jhunka_Bhakri_Marathi_Food_by_Dr._Raju_Kasambe_DSCN0221_(8).jpg) | Dr. Raju Kasambe | CC BY-SA 4.0 |

@@ -49,7 +49,7 @@ export function toggleCompare(id) {
 }
 
 export const CATEGORY_EMOJI = {
-  vegetables: '🥬', fruits: '🥭', 'seeds-nuts': '🥜', 'grains-pulses': '🌾', 'dairy-staples': '🥛', recipes: '🍛',
+  vegetables: '🥬', fruits: '🥭', 'seeds-nuts': '🥜', 'grains-pulses': '🌾', 'dairy-staples': '🥛', 'non-veg': '🍗', recipes: '🍛',
 };
 
 export function imageHTML(food, cls = '') {
@@ -64,7 +64,7 @@ export function esc(s) {
 }
 
 export const TAG_LABELS = {
-  vegan: 'Vegan', upvas: 'Upvas', jain: 'Jain-friendly', 'high-protein': 'High protein', 'high-fibre': 'High fibre', 'low-calorie': 'Low calorie',
+  vegetarian: 'Vegetarian', 'non-veg': 'Non-veg', vegan: 'Vegan', upvas: 'Upvas', jain: 'Jain-friendly', 'high-protein': 'High protein', 'high-fibre': 'High fibre', 'low-calorie': 'Low calorie',
 };
 
 // Shared header: theme toggle + compare count.

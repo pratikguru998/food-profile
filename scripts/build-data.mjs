@@ -5,7 +5,7 @@
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { COLUMNS, vegetables, fruits, seedsNuts, grains, dairyStaples } from '../data/src/raw.mjs';
+import { COLUMNS, vegetables, fruits, seedsNuts, grains, dairyStaples, nonVeg } from '../data/src/raw.mjs';
 import { extras, recipes } from '../data/src/recipes.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -21,6 +21,7 @@ const CATEGORIES = [
   { id: 'seeds-nuts', name: 'Seeds & Nuts', marathi: 'बिया व सुका मेवा', rows: seedsNuts },
   { id: 'grains-pulses', name: 'Grains & Pulses', marathi: 'धान्य व कडधान्य', rows: grains },
   { id: 'dairy-staples', name: 'Dairy & Staples', marathi: 'दूध व मसाले', rows: dairyStaples },
+  { id: 'non-veg', name: 'Meat, Fish & Eggs', marathi: 'मांसाहार व अंडी', rows: nonVeg },
 ];
 
 const byId = new Map();
@@ -29,9 +30,11 @@ const errors = [];
 
 function autoTags(n, flags) {
   const t = [];
-  if (!flags.includes('d')) t.push('vegan');
-  if (flags.includes('u')) t.push('upvas');
-  if (!flags.includes('r')) t.push('jain');
+  const nonVeg = flags.includes('n');
+  t.push(nonVeg ? 'non-veg' : 'vegetarian');
+  if (!nonVeg && !flags.includes('d')) t.push('vegan');
+  if (!nonVeg && flags.includes('u')) t.push('upvas');
+  if (!nonVeg && !flags.includes('r')) t.push('jain');
   if (n.protein >= 10 || (n.kcal > 0 && (n.protein * 4) / n.kcal >= 0.2 && n.protein >= 3)) t.push('high-protein');
   if (n.fibre >= 6) t.push('high-fibre');
   if (n.kcal <= 50) t.push('low-calorie');
@@ -70,6 +73,7 @@ for (const [id, name, marathiName, subcategory, servingLabel, servingG, yieldG, 
     if (!src.flags.includes('u')) flags = flags.replace('u', '');
     if (src.flags.includes('d') && !flags.includes('d')) flags += 'd';
     if (src.flags.includes('r') && !flags.includes('r')) flags += 'r';
+    if (src.flags.includes('n') && !flags.includes('n')) flags += 'n';
   }
   const nutrients = Object.fromEntries(COLUMNS.map((k) => [k, round((sum[k] / yieldG) * 100)]));
   const item = {

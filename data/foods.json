@@ -27,6 +27,11 @@
    "marathi": "दूध व मसाले"
   },
   {
+   "id": "non-veg",
+   "name": "Meat, Fish & Eggs",
+   "marathi": "मांसाहार व अंडी"
+  },
+  {
    "id": "recipes",
    "name": "Recipes",
    "marathi": "पाककृती"
@@ -69,6 +74,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -118,6 +124,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -168,6 +175,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain"
    ],
@@ -216,6 +224,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -266,6 +275,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -316,6 +326,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -365,6 +376,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -414,6 +426,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -465,6 +478,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -514,6 +528,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -564,6 +579,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -614,6 +630,7 @@
    },
    "gi": 18,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -663,6 +680,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -712,6 +730,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -761,6 +780,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -810,6 +830,7 @@
    },
    "gi": 65,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -860,6 +881,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -910,6 +932,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -959,6 +982,7 @@
    },
    "gi": 20,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -1008,6 +1032,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -1057,6 +1082,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -1106,6 +1132,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -1156,6 +1183,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -1205,6 +1233,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein"
@@ -1254,6 +1283,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -1304,6 +1334,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -1353,6 +1384,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -1403,6 +1435,7 @@
    },
    "gi": 48,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein"
@@ -1452,6 +1485,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -1502,6 +1536,7 @@
    },
    "gi": 10,
    "tags": [
+    "vegetarian",
     "vegan",
     "low-calorie"
    ],
@@ -1550,6 +1585,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "IFCT 2017 / USDA FDC (approx.)",
@@ -1597,6 +1633,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas"
    ],
@@ -1645,6 +1682,7 @@
    },
    "gi": 78,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas"
    ],
@@ -1693,6 +1731,7 @@
    },
    "gi": 63,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas"
    ],
@@ -1741,6 +1780,7 @@
    },
    "gi": 51,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas"
    ],
@@ -1789,6 +1829,7 @@
    },
    "gi": 39,
    "tags": [
+    "vegetarian",
     "vegan",
     "low-calorie"
    ],
@@ -1837,6 +1878,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "low-calorie"
    ],
@@ -1885,6 +1927,7 @@
    },
    "gi": 61,
    "tags": [
+    "vegetarian",
     "vegan",
     "low-calorie"
    ],
@@ -1933,6 +1976,7 @@
    },
    "gi": 55,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas"
    ],
@@ -1981,6 +2025,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -2031,6 +2076,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -2080,6 +2126,7 @@
    },
    "gi": 10,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "low-calorie"
@@ -2129,6 +2176,7 @@
    },
    "gi": 52,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain"
    ],
@@ -2177,6 +2225,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -2227,6 +2276,7 @@
    },
    "gi": 42,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -2276,6 +2326,7 @@
    },
    "gi": 51,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -2325,6 +2376,7 @@
    },
    "gi": 51,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -2374,6 +2426,7 @@
    },
    "gi": 55,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -2423,6 +2476,7 @@
    },
    "gi": 24,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -2472,6 +2526,7 @@
    },
    "gi": 54,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -2521,6 +2576,7 @@
    },
    "gi": 60,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -2571,6 +2627,7 @@
    },
    "gi": 50,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -2620,6 +2677,7 @@
    },
    "gi": 59,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -2670,6 +2728,7 @@
    },
    "gi": 54,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -2720,6 +2779,7 @@
    },
    "gi": 25,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -2769,6 +2829,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -2819,6 +2880,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -2868,6 +2930,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -2917,6 +2980,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -2967,6 +3031,7 @@
    },
    "gi": 23,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -3016,6 +3081,7 @@
    },
    "gi": 43,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3066,6 +3132,7 @@
    },
    "gi": 40,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3116,6 +3183,7 @@
    },
    "gi": 20,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3166,6 +3234,7 @@
    },
    "gi": 35,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -3215,6 +3284,7 @@
    },
    "gi": 53,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -3264,6 +3334,7 @@
    },
    "gi": 61,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -3313,6 +3384,7 @@
    },
    "gi": 40,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3363,6 +3435,7 @@
    },
    "gi": 36,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -3412,6 +3485,7 @@
    },
    "gi": 72,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3462,6 +3536,7 @@
    },
    "gi": 65,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3512,6 +3587,7 @@
    },
    "gi": 55,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3562,6 +3638,7 @@
    },
    "gi": 42,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3612,6 +3689,7 @@
    },
    "gi": 64,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -3661,6 +3739,7 @@
    },
    "gi": 61,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3711,6 +3790,7 @@
    },
    "gi": 14,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3762,6 +3842,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3813,6 +3894,7 @@
    },
    "gi": 22,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3863,6 +3945,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3914,6 +3997,7 @@
    },
    "gi": 15,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -3965,6 +4049,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -4015,6 +4100,7 @@
    },
    "gi": 45,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -4065,6 +4151,7 @@
    },
    "gi": 35,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -4116,6 +4203,7 @@
    },
    "gi": 35,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -4166,6 +4254,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -4216,6 +4305,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -4266,6 +4356,7 @@
    },
    "gi": 35,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -4316,6 +4407,7 @@
    },
    "gi": 25,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -4366,6 +4458,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -4416,6 +4509,7 @@
    },
    "gi": 1,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -4466,6 +4560,7 @@
    },
    "gi": 62,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -4516,6 +4611,7 @@
    },
    "gi": 60,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -4566,6 +4662,7 @@
    },
    "gi": 65,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-fibre"
@@ -4615,6 +4712,7 @@
    },
    "gi": 62,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -4665,6 +4763,7 @@
    },
    "gi": 71,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein"
@@ -4714,6 +4813,7 @@
    },
    "gi": 73,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain"
    ],
@@ -4762,6 +4862,7 @@
    },
    "gi": 70,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain"
    ],
@@ -4810,6 +4911,7 @@
    },
    "gi": 66,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein"
@@ -4859,6 +4961,7 @@
    },
    "gi": 67,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -4908,6 +5011,7 @@
    },
    "gi": 42,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -4958,6 +5062,7 @@
    },
    "gi": 97,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -5009,6 +5114,7 @@
    },
    "gi": 29,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -5059,6 +5165,7 @@
    },
    "gi": 31,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -5109,6 +5216,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -5159,6 +5267,7 @@
    },
    "gi": 11,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -5209,6 +5318,7 @@
    },
    "gi": 35,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -5259,6 +5369,7 @@
    },
    "gi": 28,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -5309,6 +5420,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -5359,6 +5471,7 @@
    },
    "gi": 42,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -5409,6 +5522,7 @@
    },
    "gi": 26,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -5459,6 +5573,7 @@
    },
    "gi": 43,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -5509,6 +5624,7 @@
    },
    "gi": 32,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -5559,6 +5675,7 @@
    },
    "gi": 29,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -5609,6 +5726,7 @@
    },
    "gi": 16,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -5659,6 +5777,7 @@
    },
    "gi": 31,
    "tags": [
+    "vegetarian",
     "upvas",
     "jain",
     "high-protein"
@@ -5708,6 +5827,7 @@
    },
    "gi": 31,
    "tags": [
+    "vegetarian",
     "upvas",
     "jain"
    ],
@@ -5756,6 +5876,7 @@
    },
    "gi": 36,
    "tags": [
+    "vegetarian",
     "upvas",
     "jain",
     "high-protein"
@@ -5805,6 +5926,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "upvas",
     "jain",
     "low-calorie"
@@ -5854,6 +5976,7 @@
    },
    "gi": 27,
    "tags": [
+    "vegetarian",
     "upvas",
     "jain",
     "high-protein"
@@ -5903,6 +6026,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "upvas",
     "jain",
     "high-protein"
@@ -5952,6 +6076,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "upvas",
     "jain"
    ],
@@ -6000,6 +6125,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "upvas",
     "jain"
    ],
@@ -6048,6 +6174,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -6097,6 +6224,7 @@
    },
    "gi": 84,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -6146,6 +6274,7 @@
    },
    "gi": 65,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -6195,6 +6324,7 @@
    },
    "gi": 58,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain"
@@ -6244,6 +6374,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -6294,6 +6425,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -6345,6 +6477,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -6395,6 +6528,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -6446,6 +6580,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -6496,6 +6631,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain"
    ],
@@ -6544,6 +6680,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -6594,6 +6731,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",
@@ -6606,6 +6744,438 @@
     "credit": "James St. John",
     "license": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Rock_salt_(halitite)_(Billianwala_Salt_Member,_Salt_Range_Formation,_Ediacaran_to_Lower_Cambrian;_Khewra_Salt_Mine,_Salt_Range,_Pakistan)_14.jpg"
+   }
+  },
+  {
+   "id": "chicken-breast",
+   "name": "Chicken breast (skinless)",
+   "marathiName": "चिकन ब्रेस्ट",
+   "category": "non-veg",
+   "subcategory": "Chicken & mutton",
+   "serving": {
+    "label": "100 g raw",
+    "grams": 100
+   },
+   "nutrients": {
+    "kcal": 120,
+    "protein": 22.5,
+    "carbs": 0,
+    "fat": 2.6,
+    "fibre": 0,
+    "sugar": 0,
+    "calcium": 5,
+    "iron": 0.4,
+    "magnesium": 28,
+    "potassium": 334,
+    "zinc": 0.7,
+    "sodium": 45,
+    "phosphorus": 213,
+    "vitA": 9,
+    "vitC": 0,
+    "b1": 0.09,
+    "b2": 0.09,
+    "b3": 10.4,
+    "b6": 0.81,
+    "folate": 4,
+    "vitE": 0.2,
+    "vitK": 0
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "IFCT 2017 / USDA FDC (approx.)",
+   "search": "raw chicken breast fillet",
+   "image": {
+    "src": "images/chicken-breast.jpg",
+    "credit": "MrBeastRapper",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CHICKEN_BREAST.jpg"
+   }
+  },
+  {
+   "id": "chicken-curry-cut",
+   "name": "Chicken curry cut (with skin)",
+   "marathiName": "चिकन (करी कट)",
+   "category": "non-veg",
+   "subcategory": "Chicken & mutton",
+   "serving": {
+    "label": "100 g raw",
+    "grams": 100
+   },
+   "nutrients": {
+    "kcal": 184,
+    "protein": 18.2,
+    "carbs": 0,
+    "fat": 12.1,
+    "fibre": 0,
+    "sugar": 0,
+    "calcium": 11,
+    "iron": 0.9,
+    "magnesium": 20,
+    "potassium": 214,
+    "zinc": 1.7,
+    "sodium": 84,
+    "phosphorus": 159,
+    "vitA": 25,
+    "vitC": 0,
+    "b1": 0.07,
+    "b2": 0.17,
+    "b3": 5.4,
+    "b6": 0.3,
+    "folate": 7,
+    "vitE": 0.3,
+    "vitK": 2
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "IFCT 2017 / USDA FDC (approx.)",
+   "search": "raw chicken pieces curry cut",
+   "image": {
+    "src": "images/chicken-curry-cut.jpg",
+    "credit": "PAULIX04",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fresh_Raw_Chicken_Parts_on_Display.jpg"
+   }
+  },
+  {
+   "id": "mutton",
+   "name": "Mutton (goat meat)",
+   "marathiName": "मटण",
+   "category": "non-veg",
+   "subcategory": "Chicken & mutton",
+   "serving": {
+    "label": "100 g raw",
+    "grams": 100
+   },
+   "nutrients": {
+    "kcal": 118,
+    "protein": 20.6,
+    "carbs": 0,
+    "fat": 3.9,
+    "fibre": 0,
+    "sugar": 0,
+    "calcium": 13,
+    "iron": 2.8,
+    "magnesium": 23,
+    "potassium": 385,
+    "zinc": 4,
+    "sodium": 82,
+    "phosphorus": 180,
+    "vitA": 0,
+    "vitC": 0,
+    "b1": 0.11,
+    "b2": 0.49,
+    "b3": 3.8,
+    "b6": 0.4,
+    "folate": 5,
+    "vitE": 0.2,
+    "vitK": 0
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "IFCT 2017 / USDA FDC (approx.)",
+   "search": "raw goat meat mutton",
+   "image": {
+    "src": "images/mutton.jpg",
+    "credit": "Jiwan JK",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_and_Mutton_meat.jpg"
+   }
+  },
+  {
+   "id": "bangda",
+   "name": "Indian mackerel (Bangda)",
+   "marathiName": "बांगडा",
+   "category": "non-veg",
+   "subcategory": "Fish & seafood",
+   "serving": {
+    "label": "1 medium fish, edible (100 g)",
+    "grams": 100
+   },
+   "nutrients": {
+    "kcal": 121,
+    "protein": 19,
+    "carbs": 0,
+    "fat": 5,
+    "fibre": 0,
+    "sugar": 0,
+    "calcium": 56,
+    "iron": 1.2,
+    "magnesium": 40,
+    "potassium": 360,
+    "zinc": 0.7,
+    "sodium": 90,
+    "phosphorus": 250,
+    "vitA": 20,
+    "vitC": 0,
+    "b1": 0.1,
+    "b2": 0.3,
+    "b3": 6.5,
+    "b6": 0.4,
+    "folate": 5,
+    "vitE": 1,
+    "vitK": 0
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "IFCT 2017 / USDA FDC (approx.)",
+   "search": "Rastrelliger kanagurta fish",
+   "image": {
+    "src": "images/bangda.jpg",
+    "credit": "Shirs96",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Indian_Mackerel.jpg"
+   }
+  },
+  {
+   "id": "paplet",
+   "name": "Pomfret (Paplet)",
+   "marathiName": "पापलेट",
+   "category": "non-veg",
+   "subcategory": "Fish & seafood",
+   "serving": {
+    "label": "1 medium fish, edible (120 g)",
+    "grams": 120
+   },
+   "nutrients": {
+    "kcal": 98,
+    "protein": 19,
+    "carbs": 0,
+    "fat": 2.5,
+    "fibre": 0,
+    "sugar": 0,
+    "calcium": 30,
+    "iron": 0.6,
+    "magnesium": 30,
+    "potassium": 300,
+    "zinc": 0.5,
+    "sodium": 80,
+    "phosphorus": 220,
+    "vitA": 30,
+    "vitC": 0,
+    "b1": 0.1,
+    "b2": 0.1,
+    "b3": 4,
+    "b6": 0.3,
+    "folate": 5,
+    "vitE": 0.7,
+    "vitK": 0
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "IFCT 2017 / USDA FDC (approx.)",
+   "search": "silver pomfret fish",
+   "image": {
+    "src": "images/paplet.jpg",
+    "credit": "Noblevmy at Malayalam Wikipedia",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pomfret_white.JPG"
+   }
+  },
+  {
+   "id": "surmai",
+   "name": "Kingfish (Surmai)",
+   "marathiName": "सुरमई",
+   "category": "non-veg",
+   "subcategory": "Fish & seafood",
+   "serving": {
+    "label": "1 slice (100 g)",
+    "grams": 100
+   },
+   "nutrients": {
+    "kcal": 105,
+    "protein": 20.3,
+    "carbs": 0,
+    "fat": 2,
+    "fibre": 0,
+    "sugar": 0,
+    "calcium": 32,
+    "iron": 1.8,
+    "magnesium": 32,
+    "potassium": 435,
+    "zinc": 0.5,
+    "sodium": 158,
+    "phosphorus": 248,
+    "vitA": 218,
+    "vitC": 1.6,
+    "b1": 0.1,
+    "b2": 0.48,
+    "b3": 8.4,
+    "b6": 0.44,
+    "folate": 9,
+    "vitE": 1,
+    "vitK": 0
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "IFCT 2017 / USDA FDC (approx.)",
+   "search": "king mackerel fish steaks",
+   "image": {
+    "src": "images/surmai.jpg",
+    "credit": "Miansari66",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Surmai_Fish.JPG"
+   }
+  },
+  {
+   "id": "kolambi",
+   "name": "Prawns (Kolambi)",
+   "marathiName": "कोळंबी",
+   "category": "non-veg",
+   "subcategory": "Fish & seafood",
+   "serving": {
+    "label": "100 g raw, peeled",
+    "grams": 100
+   },
+   "nutrients": {
+    "kcal": 85,
+    "protein": 20.1,
+    "carbs": 0,
+    "fat": 0.5,
+    "fibre": 0,
+    "sugar": 0,
+    "calcium": 64,
+    "iron": 0.2,
+    "magnesium": 22,
+    "potassium": 113,
+    "zinc": 1.1,
+    "sodium": 148,
+    "phosphorus": 214,
+    "vitA": 0,
+    "vitC": 0,
+    "b1": 0.02,
+    "b2": 0.02,
+    "b3": 2.7,
+    "b6": 0.16,
+    "folate": 19,
+    "vitE": 1.3,
+    "vitK": 0
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "IFCT 2017 / USDA FDC (approx.)",
+   "search": "raw prawns peeled",
+   "image": {
+    "src": "images/kolambi.jpg",
+    "credit": "Vis M",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prawn_raw_cleaned_2021.jpg"
+   }
+  },
+  {
+   "id": "whole-egg",
+   "name": "Whole egg",
+   "marathiName": "अंडे",
+   "category": "non-veg",
+   "subcategory": "Eggs",
+   "serving": {
+    "label": "1 egg (50 g)",
+    "grams": 50
+   },
+   "nutrients": {
+    "kcal": 143,
+    "protein": 12.6,
+    "carbs": 0.7,
+    "fat": 9.5,
+    "fibre": 0,
+    "sugar": 0.4,
+    "calcium": 56,
+    "iron": 1.8,
+    "magnesium": 12,
+    "potassium": 138,
+    "zinc": 1.3,
+    "sodium": 142,
+    "phosphorus": 198,
+    "vitA": 160,
+    "vitC": 0,
+    "b1": 0.04,
+    "b2": 0.46,
+    "b3": 0.1,
+    "b6": 0.17,
+    "folate": 47,
+    "vitE": 1.1,
+    "vitK": 0.3
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "IFCT 2017 / USDA FDC (approx.)",
+   "search": "chicken eggs",
+   "image": {
+    "src": "images/whole-egg.jpg",
+    "credit": "Justus Blümer from Deutschland",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brown_chicken_eggs_(1).jpg"
+   }
+  },
+  {
+   "id": "egg-white",
+   "name": "Egg white",
+   "marathiName": "अंड्याचा पांढरा भाग",
+   "category": "non-veg",
+   "subcategory": "Eggs",
+   "serving": {
+    "label": "1 egg white (33 g)",
+    "grams": 33
+   },
+   "nutrients": {
+    "kcal": 52,
+    "protein": 10.9,
+    "carbs": 0.7,
+    "fat": 0.2,
+    "fibre": 0,
+    "sugar": 0.7,
+    "calcium": 7,
+    "iron": 0.1,
+    "magnesium": 11,
+    "potassium": 163,
+    "zinc": 0,
+    "sodium": 166,
+    "phosphorus": 15,
+    "vitA": 0,
+    "vitC": 0,
+    "b1": 0,
+    "b2": 0.44,
+    "b3": 0.1,
+    "b6": 0,
+    "folate": 4,
+    "vitE": 0,
+    "vitK": 0
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "IFCT 2017 / USDA FDC (approx.)",
+   "search": "egg white albumen",
+   "image": {
+    "src": "images/egg-white.jpg",
+    "credit": "Douglas P Perkins",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_egg_whites.jpg"
    }
   },
   {
@@ -6644,6 +7214,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -6776,6 +7347,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -6890,6 +7462,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "upvas"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -6998,6 +7571,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "high-fibre"
    ],
@@ -7131,6 +7705,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -7275,6 +7850,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "jain"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -7365,6 +7941,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "jain",
     "high-protein"
    ],
@@ -7450,6 +8027,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain"
    ],
@@ -7589,6 +8167,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -7703,6 +8282,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -7817,6 +8397,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -7937,6 +8518,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -8027,6 +8609,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "low-calorie"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -8111,6 +8694,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -8237,6 +8821,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -8345,6 +8930,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "high-fibre"
    ],
@@ -8441,7 +9027,9 @@
     "vitK": 6.55
    },
    "gi": null,
-   "tags": [],
+   "tags": [
+    "vegetarian"
+   ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
    "description": "Mumbai street-food mashed vegetable curry cooked in butter, served with buttered pav.",
    "batch": {
@@ -8566,6 +9154,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "jain"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -8662,6 +9251,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -8746,6 +9336,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-fibre"
@@ -8808,6 +9399,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-fibre"
@@ -8870,6 +9462,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-fibre"
@@ -8894,6 +9487,75 @@
     "credit": "Medhi jyoti",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Ragi_roti.jpg"
+   }
+  },
+  {
+   "id": "roti",
+   "name": "Wheat Roti (Phulka, no oil)",
+   "marathiName": "फुलका",
+   "category": "recipes",
+   "subcategory": "Breads & rice",
+   "serving": {
+    "label": "1 roti (35 g)",
+    "grams": 35
+   },
+   "nutrients": {
+    "kcal": 234,
+    "protein": 8.34,
+    "carbs": 49.1,
+    "fat": 1.17,
+    "fibre": 7.72,
+    "sugar": 0.28,
+    "calcium": 20.9,
+    "iron": 2.76,
+    "magnesium": 82.8,
+    "potassium": 250,
+    "zinc": 1.79,
+    "sodium": 269,
+    "phosphorus": 239,
+    "vitA": 0,
+    "vitC": 0,
+    "b1": 0.29,
+    "b2": 0.11,
+    "b3": 3.45,
+    "b6": 0.28,
+    "folate": 26.2,
+    "vitE": 0.48,
+    "vitK": 1.31
+   },
+   "gi": null,
+   "tags": [
+    "vegetarian",
+    "vegan",
+    "jain",
+    "high-fibre"
+   ],
+   "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
+   "description": "Plain whole-wheat roti puffed on the flame, with no oil or ghee.",
+   "batch": {
+    "yieldG": 145,
+    "rawWeightG": 101
+   },
+   "ingredients": [
+    {
+     "id": "gahu",
+     "name": "Whole wheat flour (Atta)",
+     "grams": 100,
+     "linkable": true
+    },
+    {
+     "id": "meeth",
+     "name": "Salt",
+     "grams": 1,
+     "linkable": true
+    }
+   ],
+   "search": "Phulka roti",
+   "image": {
+    "src": "images/roti.jpg",
+    "credit": "Yakshitha",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wheat_Roti_2.jpg"
    }
   },
   {
@@ -8932,6 +9594,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-fibre"
@@ -9006,6 +9669,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain"
    ],
@@ -9067,6 +9731,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain"
    ],
@@ -9194,6 +9859,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -9332,6 +9998,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -9428,6 +10095,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas"
    ],
@@ -9525,6 +10193,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -9627,6 +10296,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain",
     "high-protein",
@@ -9738,6 +10408,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "jain"
    ],
@@ -9841,6 +10512,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "jain",
     "high-fibre"
    ],
@@ -9932,6 +10604,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "jain"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -10010,6 +10683,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "upvas",
     "jain"
    ],
@@ -10077,6 +10751,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "upvas",
     "jain",
     "high-protein"
@@ -10157,6 +10832,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "upvas",
     "jain"
    ],
@@ -10230,6 +10906,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "jain"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -10308,6 +10985,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "jain"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -10404,6 +11082,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "jain"
    ],
    "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
@@ -10482,6 +11161,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "upvas",
     "jain",
     "high-protein",
@@ -10563,6 +11243,7 @@
    },
    "gi": null,
    "tags": [
+    "vegetarian",
     "vegan",
     "upvas",
     "jain",

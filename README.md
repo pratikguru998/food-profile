@@ -1,6 +1,6 @@
 # Maharashtrian Food Profile · पोषण माहिती
 
-A static website showing the calories, macronutrients, vitamins and minerals of foods eaten in Maharashtra: vegetables, fruits, seeds & nuts, grains & pulses, dairy & staples, and around 40 traditional recipes (poha, misal, puran poli, thalipeeth, modak and more).
+A static website showing the calories, macronutrients, vitamins and minerals of foods eaten in Maharashtra: vegetables, fruits, seeds & nuts, grains & pulses, dairy & staples, meat, fish & eggs, and around 40 traditional recipes (poha, misal, puran poli, thalipeeth, modak and more).
 
 **Every chart uses a fixed scale**, so any two foods can be compared directly:
 

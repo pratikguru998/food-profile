@@ -15,12 +15,13 @@
   --protein: #257de0;
   --carbs: #f47230;
   --fat: #00b894;
-  --fibre: #8a8a8a;
-  --sugar: #c4a7b6;
+  --fibre: #6a4ce2;
+  --sugar: #ee7fac;
   --other: #e9e4da;
-  --dv: #257de0;
+  --vit: #f2a600;
+  --dv: #008a17;
   --dv-limit: #dc3c3d;
-  --kcal: #f47230;
+  --kcal: #4a5160;
   --good: #006c10;
   --warn-bg: #fff3d6;
   --warn-ink: #7a4c00;
@@ -34,8 +35,8 @@
     --page: #0b0b0b; --surface: #191919; --surface-2: #232323; --text: #efefef; --text-2: #9c9c9c;
     --grid: #303030; --axis: #474747; --border: rgba(255,255,255,.10);
     --accent: #ff8a5c; --accent-soft: #3a2118;
-    --protein: #338ced; --carbs: #e76624; --fat: #00a888; --fibre: #7a7a7a; --sugar: #9c7d8d; --other: #2c2c2c;
-    --dv: #338ced; --dv-limit: #eb6263; --kcal: #e76624; --good: #53c556; --warn-bg: #3a2c0c; --warn-ink: #fbd27a;
+    --protein: #338ced; --carbs: #e76624; --fat: #00a888; --fibre: #9887ef; --sugar: #e24d8b; --other: #2c2c2c;
+    --vit: #d28e05; --dv: #0aac23; --dv-limit: #eb6263; --kcal: #c9c9c9; --good: #53c556; --warn-bg: #3a2c0c; --warn-ink: #fbd27a;
   }
 }
 :root[data-theme="dark"] {
@@ -43,8 +44,8 @@
   --page: #0b0b0b; --surface: #191919; --surface-2: #232323; --text: #efefef; --text-2: #9c9c9c;
   --grid: #303030; --axis: #474747; --border: rgba(255,255,255,.10);
   --accent: #ff8a5c; --accent-soft: #3a2118;
-  --protein: #338ced; --carbs: #e76624; --fat: #00a888; --fibre: #7a7a7a; --sugar: #9c7d8d; --other: #2c2c2c;
-  --dv: #338ced; --dv-limit: #eb6263; --kcal: #e76624; --good: #53c556; --warn-bg: #3a2c0c; --warn-ink: #fbd27a;
+  --protein: #338ced; --carbs: #e76624; --fat: #00a888; --fibre: #9887ef; --sugar: #e24d8b; --other: #2c2c2c;
+  --vit: #d28e05; --dv: #0aac23; --dv-limit: #eb6263; --kcal: #c9c9c9; --good: #53c556; --warn-bg: #3a2c0c; --warn-ink: #fbd27a;
 }
 
 * { box-sizing: border-box; }
@@ -169,6 +170,7 @@ select { padding: 10px 12px; border-radius: 12px; border: 1px solid var(--border
 .bar-track { position: relative; height: 12px; background: linear-gradient(to right, var(--grid) 1px, transparent 1px) 0 0 / 25% 100%, var(--surface-2); border-radius: 0 3px 3px 0; border-left: 1px solid var(--axis); }
 .bar { display: block; height: 100%; border-radius: 0 4px 4px 0; min-width: 0; }
 .bar.dv { background: var(--dv); }
+.bar.dv-vit { background: var(--vit); }
 .bar.dv-limit { background: var(--dv-limit); }
 .over { position: absolute; right: -10px; top: 50%; transform: translateY(-55%); font-weight: 800; color: var(--text); font-size: 1rem; }
 .bar-value { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -188,7 +190,7 @@ select { padding: 10px 12px; border-radius: 12px; border: 1px solid var(--border
 /* Badges */
 .badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .badge { font-size: .8rem; padding: 4px 10px; border-radius: 999px; background: var(--surface-2); }
-.badge.hi { background: color-mix(in srgb, var(--dv) 14%, transparent); color: var(--text); font-weight: 600; }
+.badge.hi { background: color-mix(in srgb, var(--dv) 16%, transparent); color: var(--text); font-weight: 600; }
 .badge.warn { background: var(--warn-bg); color: var(--warn-ink); }
 
 /* Ingredients */

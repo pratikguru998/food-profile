@@ -68,7 +68,7 @@ function render(mode) {
   <div class="panels">
     <section class="panel"><h2>Macronutrients <small>${scales.modes[mode].label}</small></h2>${macroBars(vals, scales, mode)}</section>
     <section class="panel"><h2>Where the calories come from</h2>${energyDonut(f)}</section>
-    <section class="panel"><h2>Vitamins <small>% of daily need</small></h2>${dvBars(vals, scales.vitamins, scales, mode)}</section>
+    <section class="panel"><h2>Vitamins <small>% of daily need</small></h2>${dvBars(vals, scales.vitamins, scales, mode, 'vit')}</section>
     <section class="panel"><h2>Minerals <small>% of daily need</small></h2>${dvBars(vals, scales.minerals, scales, mode)}</section>
     <section class="panel wide"><h2>Highlights <small>per serving</small></h2>${badges(f, scales)}</section>
     ${ingredients}

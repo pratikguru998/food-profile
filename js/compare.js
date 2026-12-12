@@ -54,7 +54,7 @@ function render() {
     ${row(`Calories · ${scales.modes[mode].label}`, (f, v) => kcalGauge(f, v, scales, mode))}
     ${row(`Macronutrients · ${scales.modes[mode].label}`, (f, v) => macroBars(v, scales, mode))}
     ${row('Where the calories come from', (f) => energyDonut(f))}
-    ${row('Vitamins · % of daily need', (f, v) => dvBars(v, scales.vitamins, scales, mode))}
+    ${row('Vitamins · % of daily need', (f, v) => dvBars(v, scales.vitamins, scales, mode, 'vit'))}
     ${row('Minerals · % of daily need', (f, v) => dvBars(v, scales.minerals, scales, mode))}
   </div>`;
   $cmp.querySelectorAll('[data-rm]').forEach((b) => b.addEventListener('click', () => {

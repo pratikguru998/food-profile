@@ -8,7 +8,7 @@
 //  vitA µg RAE, vitC mg, B1 mg, B2 mg, B3 mg, B6 mg, folate µg, vitE mg, vitK µg
 //
 // Row: [id, English name, Marathi name, subcategory, serving label, serving g, flags, n, GI|null, Commons search]
-// flags: u = upvas/fasting-friendly, r = root/bulb (not Jain), d = dairy/animal
+// flags: u = upvas/fasting-friendly, r = root/bulb (not Jain), d = dairy, n = non-vegetarian
 
 export const COLUMNS = ['kcal','protein','carbs','fat','fibre','sugar','calcium','iron','magnesium','potassium','zinc','sodium','phosphorus','vitA','vitC','b1','b2','b3','b6','folate','vitE','vitK'];
 
@@ -166,4 +166,18 @@ export const dairyStaples = [
   ['hing','Asafoetida','हिंग','Spices & masalas','1 pinch (0.5 g)',0.5,'',[297,4.0,68.0,1.1,4.1,0,690,39.4,0,0,0,0,50,0,0,0.58,0.04,0.3,0,0,0,0],null,'asafoetida hing powder'],
   ['kala-masala','Kala masala','काळा मसाला','Spices & masalas','1 tsp (3 g)',3,'',[430,12.0,45.0,24.0,24.0,2.0,550,18.0,280,1300,3.5,40,330,25,2,0.3,0.3,3.0,0.4,30,3.0,35],null,'kala masala spice blend'],
   ['meeth','Salt','मीठ','Spices & masalas','1/2 tsp (3 g)',3,'u',[0,0,0,0,0,0,24,0.3,1,8,0.1,38758,0,0,0,0,0,0,0,0,0,0],null,'salt crystals'],
+];
+
+// Meat, fish & eggs — per 100 g raw edible portion (USDA FDC / IFCT 2017, approx.).
+// flag n = non-vegetarian (never tagged vegetarian, vegan, Jain or upvas).
+export const nonVeg = [
+  ['chicken-breast','Chicken breast (skinless)','चिकन ब्रेस्ट','Chicken & mutton','100 g raw',100,'n',[120,22.5,0,2.6,0,0,5,0.4,28,334,0.7,45,213,9,0,0.09,0.09,10.4,0.81,4,0.2,0],null,'raw chicken breast fillet'],
+  ['chicken-curry-cut','Chicken curry cut (with skin)','चिकन (करी कट)','Chicken & mutton','100 g raw',100,'n',[184,18.2,0,12.1,0,0,11,0.9,20,214,1.7,84,159,25,0,0.07,0.17,5.4,0.3,7,0.3,2],null,'raw chicken pieces curry cut'],
+  ['mutton','Mutton (goat meat)','मटण','Chicken & mutton','100 g raw',100,'n',[118,20.6,0,3.9,0,0,13,2.8,23,385,4.0,82,180,0,0,0.11,0.49,3.8,0.4,5,0.2,0],null,'raw goat meat mutton'],
+  ['bangda','Indian mackerel (Bangda)','बांगडा','Fish & seafood','1 medium fish, edible (100 g)',100,'n',[121,19.0,0,5.0,0,0,56,1.2,40,360,0.7,90,250,20,0,0.1,0.3,6.5,0.4,5,1.0,0],null,'Rastrelliger kanagurta fish'],
+  ['paplet','Pomfret (Paplet)','पापलेट','Fish & seafood','1 medium fish, edible (120 g)',120,'n',[98,19.0,0,2.5,0,0,30,0.6,30,300,0.5,80,220,30,0,0.1,0.1,4.0,0.3,5,0.7,0],null,'silver pomfret fish'],
+  ['surmai','Kingfish (Surmai)','सुरमई','Fish & seafood','1 slice (100 g)',100,'n',[105,20.3,0,2.0,0,0,32,1.8,32,435,0.5,158,248,218,1.6,0.1,0.48,8.4,0.44,9,1.0,0],null,'king mackerel fish steaks'],
+  ['kolambi','Prawns (Kolambi)','कोळंबी','Fish & seafood','100 g raw, peeled',100,'n',[85,20.1,0,0.5,0,0,64,0.2,22,113,1.1,148,214,0,0,0.02,0.02,2.7,0.16,19,1.3,0],null,'raw prawns peeled'],
+  ['whole-egg','Whole egg','अंडे','Eggs','1 egg (50 g)',50,'n',[143,12.6,0.7,9.5,0,0.4,56,1.8,12,138,1.3,142,198,160,0,0.04,0.46,0.1,0.17,47,1.1,0.3],null,'chicken eggs'],
+  ['egg-white','Egg white','अंड्याचा पांढरा भाग','Eggs','1 egg white (33 g)',33,'n',[52,10.9,0.7,0.2,0,0.7,7,0.1,11,163,0.0,166,15,0,0,0.0,0.44,0.1,0.0,4,0,0],null,'egg white albumen'],
 ];

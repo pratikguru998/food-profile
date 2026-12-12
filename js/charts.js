@@ -82,7 +82,7 @@ export function energyDonut(food) {
 }
 
 // 4. %DV bars on a fixed 0–100% axis; values above 100% are clipped with a marker.
-export function dvBars(vals, list, scales, mode) {
+export function dvBars(vals, list, scales, mode, kind = 'min') {
   const m = scales.modes[mode];
   const rows = list.map((it) => {
     const v = vals[it.key];
@@ -91,7 +91,7 @@ export function dvBars(vals, list, scales, mode) {
     return `
     <div class="bar-row" data-tip="${esc(`${it.label}: ${fmt(v)} ${it.unit} = ${Math.round(p)}% of ${it.limit ? 'daily limit' : 'daily need'} (${it.dv} ${it.unit})`)}" tabindex="0">
       <span class="bar-label">${it.label}</span>
-      <span class="bar-track"><span class="bar ${it.limit ? 'dv-limit' : 'dv'}" style="width:${pct(p, scales.dvMax)}%"></span>${over ? '<span class="over" title="above 100%">›</span>' : ''}</span>
+      <span class="bar-track"><span class="bar ${it.limit ? 'dv-limit' : kind === 'vit' ? 'dv-vit' : 'dv'}" style="width:${pct(p, scales.dvMax)}%"></span>${over ? '<span class="over" title="above 100%">›</span>' : ''}</span>
       <span class="bar-value"><b>${Math.round(p)}%</b> <small>${fmt(v)} ${it.unit}</small></span>
     </div>`;
   }).join('');

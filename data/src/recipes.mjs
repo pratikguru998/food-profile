@@ -83,6 +83,8 @@ export const recipes = [
     [['bajra',100]],'Pearl-millet flatbread, often topped with butter and eaten in winter.','Bajra roti bhakri'],
   ['nachni-bhakri','Nachni Bhakri','नाचणीची भाकरी','Breads & rice','1 bhakri (60 g)',60,160,
     [['nachni',100]],'Finger-millet flatbread from the Konkan and ghats; very high in calcium.','Ragi roti'],
+  ['roti','Wheat Roti (Phulka, no oil)','फुलका','Breads & rice','1 roti (35 g)',35,145,
+    [['gahu',100],['meeth',1]],'Plain whole-wheat roti puffed on the flame, with no oil or ghee.','Phulka roti'],
   ['poli','Poli (Chapati)','पोळी','Breads & rice','1 poli (40 g)',40,150,
     [['gahu',100],['shengdana-tel',5],['meeth',1]],'Thin whole-wheat chapati, the default bread of urban homes.','Chapati'],
   ['bhaat','Steamed Rice (Bhaat)','भात','Breads & rice','1 vati (150 g)',150,300,
