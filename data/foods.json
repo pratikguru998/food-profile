@@ -6885,9 +6885,9 @@
    "search": "raw goat meat mutton",
    "image": {
     "src": "images/mutton.jpg",
-    "credit": "Jiwan JK",
+    "credit": "Kalungi Nathan",
     "license": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Chicken_and_Mutton_meat.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Goat_meat.jpg"
    }
   },
   {
@@ -6933,9 +6933,9 @@
    "search": "Rastrelliger kanagurta fish",
    "image": {
     "src": "images/bangda.jpg",
-    "credit": "Shirs96",
-    "license": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Indian_Mackerel.jpg"
+    "credit": "Kudus Kadharsha, Ponnuvel Mohanchander",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rastrelliger_kanagurta_India.jpg"
    }
   },
   {
@@ -10474,6 +10474,1131 @@
     "credit": "No machine-readable author provided. J.P.Lon~commonswiki assumed (based on copyright claims).",
     "license": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Bombaymix.jpg"
+   }
+  },
+  {
+   "id": "chicken-rassa",
+   "name": "Chicken Rassa (curry)",
+   "marathiName": "कोंबडीचा रस्सा",
+   "category": "recipes",
+   "subcategory": "Non-veg dishes",
+   "serving": {
+    "label": "1 vati (200 g)",
+    "grams": 200
+   },
+   "nutrients": {
+    "kcal": 165,
+    "protein": 9.9,
+    "carbs": 4.01,
+    "fat": 12.4,
+    "fibre": 1.48,
+    "sugar": 1.23,
+    "calcium": 21.7,
+    "iron": 1.07,
+    "magnesium": 20.5,
+    "potassium": 212,
+    "zinc": 1.04,
+    "sodium": 368,
+    "phosphorus": 101,
+    "vitA": 30.5,
+    "vitC": 3.08,
+    "b1": 0.06,
+    "b2": 0.11,
+    "b3": 2.94,
+    "b6": 0.22,
+    "folate": 9.13,
+    "vitE": 1.2,
+    "vitK": 4.68
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
+   "description": "Home-style Maharashtrian chicken curry with roasted onion-coconut masala.",
+   "batch": {
+    "yieldG": 1000,
+    "rawWeightG": 873
+   },
+   "ingredients": [
+    {
+     "id": "chicken-curry-cut",
+     "name": "Chicken curry cut (with skin)",
+     "grams": 500,
+     "linkable": true
+    },
+    {
+     "id": "kanda",
+     "name": "Onion",
+     "grams": 150,
+     "linkable": true
+    },
+    {
+     "id": "tomato",
+     "name": "Tomato",
+     "grams": 100,
+     "linkable": true
+    },
+    {
+     "id": "khobra",
+     "name": "Dry coconut (Copra)",
+     "grams": 30,
+     "linkable": true
+    },
+    {
+     "id": "ale",
+     "name": "Ginger",
+     "grams": 10,
+     "linkable": true
+    },
+    {
+     "id": "lasun",
+     "name": "Garlic",
+     "grams": 10,
+     "linkable": true
+    },
+    {
+     "id": "shengdana-tel",
+     "name": "Groundnut oil",
+     "grams": 40,
+     "linkable": true
+    },
+    {
+     "id": "kala-masala",
+     "name": "Kala masala",
+     "grams": 10,
+     "linkable": true
+    },
+    {
+     "id": "lal-tikhat",
+     "name": "Red chilli powder",
+     "grams": 8,
+     "linkable": true
+    },
+    {
+     "id": "halad",
+     "name": "Turmeric powder",
+     "grams": 2,
+     "linkable": true
+    },
+    {
+     "id": "meeth",
+     "name": "Salt",
+     "grams": 8,
+     "linkable": true
+    },
+    {
+     "id": "kothimbir",
+     "name": "Coriander leaves",
+     "grams": 5,
+     "linkable": true
+    }
+   ],
+   "search": "Chicken curry Maharashtrian",
+   "image": {
+    "src": "images/chicken-rassa.jpg",
+    "credit": "Sharayu Sonawane",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gavran_Maharashtrian_Spicy_Chicken_Curry.jpg"
+   }
+  },
+  {
+   "id": "tambda-rassa",
+   "name": "Kolhapuri Tambda Rassa (mutton)",
+   "marathiName": "तांबडा रस्सा",
+   "category": "recipes",
+   "subcategory": "Non-veg dishes",
+   "serving": {
+    "label": "1 vati (200 g)",
+    "grams": 200
+   },
+   "nutrients": {
+    "kcal": 115,
+    "protein": 8.67,
+    "carbs": 3.33,
+    "fat": 7.9,
+    "fibre": 1.37,
+    "sugar": 0.84,
+    "calcium": 22.6,
+    "iron": 1.62,
+    "magnesium": 18.6,
+    "potassium": 224,
+    "zinc": 1.73,
+    "sodium": 291,
+    "phosphorus": 89.4,
+    "vitA": 17.3,
+    "vitC": 1.32,
+    "b1": 0.06,
+    "b2": 0.21,
+    "b3": 1.68,
+    "b6": 0.22,
+    "folate": 5.44,
+    "vitE": 1.16,
+    "vitK": 1.59
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
+   "description": "Fiery red mutton broth from Kolhapur, usually served with pandhra rassa and bhakri.",
+   "batch": {
+    "yieldG": 1300,
+    "rawWeightG": 803
+   },
+   "ingredients": [
+    {
+     "id": "mutton",
+     "name": "Mutton (goat meat)",
+     "grams": 500,
+     "linkable": true
+    },
+    {
+     "id": "kanda",
+     "name": "Onion",
+     "grams": 150,
+     "linkable": true
+    },
+    {
+     "id": "khobra",
+     "name": "Dry coconut (Copra)",
+     "grams": 40,
+     "linkable": true
+    },
+    {
+     "id": "til",
+     "name": "Sesame seeds",
+     "grams": 5,
+     "linkable": true
+    },
+    {
+     "id": "lal-tikhat",
+     "name": "Red chilli powder",
+     "grams": 15,
+     "linkable": true
+    },
+    {
+     "id": "kala-masala",
+     "name": "Kala masala",
+     "grams": 10,
+     "linkable": true
+    },
+    {
+     "id": "ale",
+     "name": "Ginger",
+     "grams": 10,
+     "linkable": true
+    },
+    {
+     "id": "lasun",
+     "name": "Garlic",
+     "grams": 15,
+     "linkable": true
+    },
+    {
+     "id": "shengdana-tel",
+     "name": "Groundnut oil",
+     "grams": 50,
+     "linkable": true
+    },
+    {
+     "id": "meeth",
+     "name": "Salt",
+     "grams": 8,
+     "linkable": true
+    }
+   ],
+   "search": "Tambda rassa Kolhapuri",
+   "image": {
+    "src": "images/tambda-rassa.jpg",
+    "credit": "Gaurav Dhwaj Khadka",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mutton_Curry_1.jpg"
+   }
+  },
+  {
+   "id": "mutton-sukka",
+   "name": "Mutton Sukka",
+   "marathiName": "मटण सुक्का",
+   "category": "recipes",
+   "subcategory": "Non-veg dishes",
+   "serving": {
+    "label": "1 vati (150 g)",
+    "grams": 150
+   },
+   "nutrients": {
+    "kcal": 225,
+    "protein": 17.3,
+    "carbs": 7.32,
+    "fat": 14.8,
+    "fibre": 2.83,
+    "sugar": 2.06,
+    "calcium": 39,
+    "iron": 3.12,
+    "magnesium": 36.4,
+    "potassium": 453,
+    "zinc": 3.43,
+    "sodium": 571,
+    "phosphorus": 178,
+    "vitA": 23.3,
+    "vitC": 3.23,
+    "b1": 0.12,
+    "b2": 0.42,
+    "b3": 3.26,
+    "b6": 0.43,
+    "folate": 11.6,
+    "vitE": 1.8,
+    "vitK": 2.5
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
+   "description": "Dry mutton cooked down with onion, dry coconut and kala masala.",
+   "batch": {
+    "yieldG": 650,
+    "rawWeightG": 845
+   },
+   "ingredients": [
+    {
+     "id": "mutton",
+     "name": "Mutton (goat meat)",
+     "grams": 500,
+     "linkable": true
+    },
+    {
+     "id": "kanda",
+     "name": "Onion",
+     "grams": 200,
+     "linkable": true
+    },
+    {
+     "id": "khobra",
+     "name": "Dry coconut (Copra)",
+     "grams": 50,
+     "linkable": true
+    },
+    {
+     "id": "shengdana-tel",
+     "name": "Groundnut oil",
+     "grams": 40,
+     "linkable": true
+    },
+    {
+     "id": "kala-masala",
+     "name": "Kala masala",
+     "grams": 12,
+     "linkable": true
+    },
+    {
+     "id": "lal-tikhat",
+     "name": "Red chilli powder",
+     "grams": 10,
+     "linkable": true
+    },
+    {
+     "id": "ale",
+     "name": "Ginger",
+     "grams": 10,
+     "linkable": true
+    },
+    {
+     "id": "lasun",
+     "name": "Garlic",
+     "grams": 15,
+     "linkable": true
+    },
+    {
+     "id": "meeth",
+     "name": "Salt",
+     "grams": 8,
+     "linkable": true
+    }
+   ],
+   "search": "Mutton sukka",
+   "image": {
+    "src": "images/mutton-sukka.jpg",
+    "credit": "Krishna Pradhan",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dry-Fry_Mutton.jpg"
+   }
+  },
+  {
+   "id": "bangda-fry",
+   "name": "Bangda Rava Fry",
+   "marathiName": "बांगडा फ्राय",
+   "category": "recipes",
+   "subcategory": "Non-veg dishes",
+   "serving": {
+    "label": "1 fish (100 g)",
+    "grams": 100
+   },
+   "nutrients": {
+    "kcal": 244,
+    "protein": 19.7,
+    "carbs": 9.06,
+    "fat": 14.7,
+    "fibre": 1.26,
+    "sugar": 0.24,
+    "calcium": 65.7,
+    "iron": 1.9,
+    "magnesium": 47.4,
+    "potassium": 421,
+    "zinc": 0.86,
+    "sodium": 671,
+    "phosphorus": 261,
+    "vitA": 47.3,
+    "vitC": 1.77,
+    "b1": 0.13,
+    "b2": 0.31,
+    "b3": 6.75,
+    "b6": 0.45,
+    "folate": 12.7,
+    "vitE": 3.23,
+    "vitK": 2.17
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
+   "description": "Konkan-style mackerel marinated in chilli-turmeric and shallow-fried in a semolina crust.",
+   "batch": {
+    "yieldG": 420,
+    "rawWeightG": 516
+   },
+   "ingredients": [
+    {
+     "id": "bangda",
+     "name": "Indian mackerel (Bangda)",
+     "grams": 400,
+     "linkable": true
+    },
+    {
+     "id": "rava",
+     "name": "Semolina (Rava/Sooji)",
+     "grams": 40,
+     "linkable": true
+    },
+    {
+     "id": "shengdana-tel",
+     "name": "Groundnut oil",
+     "grams": 40,
+     "linkable": true
+    },
+    {
+     "id": "lal-tikhat",
+     "name": "Red chilli powder",
+     "grams": 8,
+     "linkable": true
+    },
+    {
+     "id": "halad",
+     "name": "Turmeric powder",
+     "grams": 2,
+     "linkable": true
+    },
+    {
+     "id": "lasun",
+     "name": "Garlic",
+     "grams": 6,
+     "linkable": true
+    },
+    {
+     "id": "ale",
+     "name": "Ginger",
+     "grams": 4,
+     "linkable": true
+    },
+    {
+     "id": "limbu",
+     "name": "Lemon",
+     "grams": 10,
+     "linkable": true
+    },
+    {
+     "id": "meeth",
+     "name": "Salt",
+     "grams": 6,
+     "linkable": true
+    }
+   ],
+   "search": "Mackerel fish fry",
+   "image": {
+    "src": "images/bangda-fry.jpg",
+    "credit": "Skasturee",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bangda_Fish_Fry.jpg"
+   }
+  },
+  {
+   "id": "surmai-fry",
+   "name": "Surmai Fry",
+   "marathiName": "सुरमई फ्राय",
+   "category": "recipes",
+   "subcategory": "Non-veg dishes",
+   "serving": {
+    "label": "1 slice (100 g)",
+    "grams": 100
+   },
+   "nutrients": {
+    "kcal": 219,
+    "protein": 21,
+    "carbs": 9.26,
+    "fat": 10.7,
+    "fibre": 1.27,
+    "sugar": 0.25,
+    "calcium": 43.8,
+    "iron": 2.48,
+    "magnesium": 40,
+    "potassium": 495,
+    "zinc": 0.68,
+    "sodium": 736,
+    "phosphorus": 260,
+    "vitA": 236,
+    "vitC": 3.45,
+    "b1": 0.13,
+    "b2": 0.49,
+    "b3": 8.57,
+    "b6": 0.5,
+    "folate": 16.5,
+    "vitE": 3.05,
+    "vitK": 2.17
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
+   "description": "Kingfish steaks coated in masala and rava, pan-fried — the Mumbai coastal favourite.",
+   "batch": {
+    "yieldG": 420,
+    "rawWeightG": 514
+   },
+   "ingredients": [
+    {
+     "id": "surmai",
+     "name": "Kingfish (Surmai)",
+     "grams": 400,
+     "linkable": true
+    },
+    {
+     "id": "rava",
+     "name": "Semolina (Rava/Sooji)",
+     "grams": 40,
+     "linkable": true
+    },
+    {
+     "id": "shengdana-tel",
+     "name": "Groundnut oil",
+     "grams": 35,
+     "linkable": true
+    },
+    {
+     "id": "lal-tikhat",
+     "name": "Red chilli powder",
+     "grams": 8,
+     "linkable": true
+    },
+    {
+     "id": "halad",
+     "name": "Turmeric powder",
+     "grams": 2,
+     "linkable": true
+    },
+    {
+     "id": "lasun",
+     "name": "Garlic",
+     "grams": 8,
+     "linkable": true
+    },
+    {
+     "id": "ale",
+     "name": "Ginger",
+     "grams": 5,
+     "linkable": true
+    },
+    {
+     "id": "limbu",
+     "name": "Lemon",
+     "grams": 10,
+     "linkable": true
+    },
+    {
+     "id": "meeth",
+     "name": "Salt",
+     "grams": 6,
+     "linkable": true
+    }
+   ],
+   "search": "Surmai fry",
+   "image": {
+    "src": "images/surmai-fry.jpg",
+    "credit": "Saint235",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Surmai_Fry.jpg"
+   }
+  },
+  {
+   "id": "malvani-fish-curry",
+   "name": "Malvani Fish Curry (Bangda)",
+   "marathiName": "मालवणी माशाचे कालवण",
+   "category": "recipes",
+   "subcategory": "Non-veg dishes",
+   "serving": {
+    "label": "1 vati (200 g)",
+    "grams": 200
+   },
+   "nutrients": {
+    "kcal": 128,
+    "protein": 8.39,
+    "carbs": 4.11,
+    "fat": 9.19,
+    "fibre": 1.91,
+    "sugar": 1.48,
+    "calcium": 31.7,
+    "iron": 1.16,
+    "magnesium": 24,
+    "potassium": 240,
+    "zinc": 0.5,
+    "sodium": 366,
+    "phosphorus": 124,
+    "vitA": 23,
+    "vitC": 1.5,
+    "b1": 0.06,
+    "b2": 0.14,
+    "b3": 2.82,
+    "b6": 0.21,
+    "folate": 7.6,
+    "vitE": 1.14,
+    "vitK": 1.17
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
+   "description": "Mackerel in a coconut and kokum gravy from the Malvan coast.",
+   "batch": {
+    "yieldG": 1000,
+    "rawWeightG": 683
+   },
+   "ingredients": [
+    {
+     "id": "bangda",
+     "name": "Indian mackerel (Bangda)",
+     "grams": 400,
+     "linkable": true
+    },
+    {
+     "id": "naral-ole",
+     "name": "Fresh coconut",
+     "grams": 150,
+     "linkable": true
+    },
+    {
+     "id": "kokum",
+     "name": "Kokum (fresh)",
+     "grams": 20,
+     "linkable": true
+    },
+    {
+     "id": "kanda",
+     "name": "Onion",
+     "grams": 60,
+     "linkable": true
+    },
+    {
+     "id": "lal-tikhat",
+     "name": "Red chilli powder",
+     "grams": 10,
+     "linkable": true
+    },
+    {
+     "id": "halad",
+     "name": "Turmeric powder",
+     "grams": 2,
+     "linkable": true
+    },
+    {
+     "id": "lasun",
+     "name": "Garlic",
+     "grams": 8,
+     "linkable": true
+    },
+    {
+     "id": "ale",
+     "name": "Ginger",
+     "grams": 5,
+     "linkable": true
+    },
+    {
+     "id": "shengdana-tel",
+     "name": "Groundnut oil",
+     "grams": 20,
+     "linkable": true
+    },
+    {
+     "id": "meeth",
+     "name": "Salt",
+     "grams": 8,
+     "linkable": true
+    }
+   ],
+   "search": "Malvani fish curry",
+   "image": {
+    "src": "images/malvani-fish-curry.jpg",
+    "credit": "goanfishcurryrice3",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fish_Curry_Rice_Thali_(22978064120).jpg"
+   }
+  },
+  {
+   "id": "kolambi-masala",
+   "name": "Kolambi Masala (prawns)",
+   "marathiName": "कोळंबी मसाला",
+   "category": "recipes",
+   "subcategory": "Non-veg dishes",
+   "serving": {
+    "label": "1 vati (150 g)",
+    "grams": 150
+   },
+   "nutrients": {
+    "kcal": 148,
+    "protein": 13.5,
+    "carbs": 5.76,
+    "fat": 8.45,
+    "fibre": 2.16,
+    "sugar": 1.86,
+    "calcium": 61.4,
+    "iron": 1,
+    "magnesium": 28.3,
+    "potassium": 219,
+    "zinc": 0.95,
+    "sodium": 473,
+    "phosphorus": 162,
+    "vitA": 25,
+    "vitC": 4.39,
+    "b1": 0.04,
+    "b2": 0.04,
+    "b3": 2,
+    "b6": 0.2,
+    "folate": 19.7,
+    "vitE": 2.14,
+    "vitK": 3.15
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
+   "description": "Prawns in a thick onion-tomato-coconut masala.",
+   "batch": {
+    "yieldG": 650,
+    "rawWeightG": 747
+   },
+   "ingredients": [
+    {
+     "id": "kolambi",
+     "name": "Prawns (Kolambi)",
+     "grams": 400,
+     "linkable": true
+    },
+    {
+     "id": "kanda",
+     "name": "Onion",
+     "grams": 150,
+     "linkable": true
+    },
+    {
+     "id": "tomato",
+     "name": "Tomato",
+     "grams": 100,
+     "linkable": true
+    },
+    {
+     "id": "khobra",
+     "name": "Dry coconut (Copra)",
+     "grams": 30,
+     "linkable": true
+    },
+    {
+     "id": "shengdana-tel",
+     "name": "Groundnut oil",
+     "grams": 30,
+     "linkable": true
+    },
+    {
+     "id": "kala-masala",
+     "name": "Kala masala",
+     "grams": 8,
+     "linkable": true
+    },
+    {
+     "id": "lal-tikhat",
+     "name": "Red chilli powder",
+     "grams": 8,
+     "linkable": true
+    },
+    {
+     "id": "halad",
+     "name": "Turmeric powder",
+     "grams": 2,
+     "linkable": true
+    },
+    {
+     "id": "lasun",
+     "name": "Garlic",
+     "grams": 8,
+     "linkable": true
+    },
+    {
+     "id": "ale",
+     "name": "Ginger",
+     "grams": 5,
+     "linkable": true
+    },
+    {
+     "id": "meeth",
+     "name": "Salt",
+     "grams": 6,
+     "linkable": true
+    }
+   ],
+   "search": "Prawn masala",
+   "image": {
+    "src": "images/kolambi-masala.jpg",
+    "credit": "Aiswaryamenonp",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prawns_Masala.jpg"
+   }
+  },
+  {
+   "id": "anda-curry",
+   "name": "Anda Curry (egg curry)",
+   "marathiName": "अंडा करी",
+   "category": "recipes",
+   "subcategory": "Non-veg dishes",
+   "serving": {
+    "label": "1 vati with 2 eggs (265 g)",
+    "grams": 265
+   },
+   "nutrients": {
+    "kcal": 122,
+    "protein": 5.54,
+    "carbs": 4.52,
+    "fat": 9.33,
+    "fibre": 1.47,
+    "sugar": 1.55,
+    "calcium": 37.7,
+    "iron": 1.3,
+    "magnesium": 15,
+    "potassium": 162,
+    "zinc": 0.68,
+    "sodium": 359,
+    "phosphorus": 95.9,
+    "vitA": 76.6,
+    "vitC": 3.54,
+    "b1": 0.04,
+    "b2": 0.19,
+    "b3": 0.28,
+    "b6": 0.14,
+    "folate": 23.9,
+    "vitE": 1.4,
+    "vitK": 2.4
+   },
+   "gi": null,
+   "tags": [
+    "non-veg"
+   ],
+   "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
+   "description": "Boiled eggs simmered in a spicy onion-tomato gravy.",
+   "batch": {
+    "yieldG": 800,
+    "rawWeightG": 635
+   },
+   "ingredients": [
+    {
+     "id": "whole-egg",
+     "name": "Whole egg",
+     "grams": 300,
+     "linkable": true
+    },
+    {
+     "id": "kanda",
+     "name": "Onion",
+     "grams": 150,
+     "linkable": true
+    },
+    {
+     "id": "tomato",
+     "name": "Tomato",
+     "grams": 100,
+     "linkable": true
+    },
+    {
+     "id": "khobra",
+     "name": "Dry coconut (Copra)",
+     "grams": 20,
+     "linkable": true
+    },
+    {
+     "id": "shengdana-tel",
+     "name": "Groundnut oil",
+     "grams": 30,
+     "linkable": true
+    },
+    {
+     "id": "kala-masala",
+     "name": "Kala masala",
+     "grams": 8,
+     "linkable": true
+    },
+    {
+     "id": "lal-tikhat",
+     "name": "Red chilli powder",
+     "grams": 6,
+     "linkable": true
+    },
+    {
+     "id": "halad",
+     "name": "Turmeric powder",
+     "grams": 2,
+     "linkable": true
+    },
+    {
+     "id": "lasun",
+     "name": "Garlic",
+     "grams": 8,
+     "linkable": true
+    },
+    {
+     "id": "ale",
+     "name": "Ginger",
+     "grams": 5,
+     "linkable": true
+    },
+    {
+     "id": "meeth",
+     "name": "Salt",
+     "grams": 6,
+     "linkable": true
+    }
+   ],
+   "search": "Egg curry",
+   "image": {
+    "src": "images/anda-curry.jpg",
+    "credit": "Yakshitha",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Egg_Curry_2022.jpg"
+   }
+  },
+  {
+   "id": "anda-bhurji",
+   "name": "Anda Bhurji",
+   "marathiName": "अंडा भुर्जी",
+   "category": "recipes",
+   "subcategory": "Non-veg dishes",
+   "serving": {
+    "label": "1 plate (150 g)",
+    "grams": 150
+   },
+   "nutrients": {
+    "kcal": 155,
+    "protein": 8.97,
+    "carbs": 3.78,
+    "fat": 11.5,
+    "fibre": 0.92,
+    "sugar": 1.72,
+    "calcium": 48.1,
+    "iron": 1.65,
+    "magnesium": 14.5,
+    "potassium": 196,
+    "zinc": 0.99,
+    "sodium": 496,
+    "phosphorus": 147,
+    "vitA": 130,
+    "vitC": 9.07,
+    "b1": 0.05,
+    "b2": 0.33,
+    "b3": 0.31,
+    "b6": 0.17,
+    "folate": 39.4,
+    "vitE": 1.93,
+    "vitK": 7.83
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
+   "description": "Spiced scrambled eggs with onion, tomato and green chilli — the street-cart classic with pav.",
+   "batch": {
+    "yieldG": 300,
+    "rawWeightG": 342
+   },
+   "ingredients": [
+    {
+     "id": "whole-egg",
+     "name": "Whole egg",
+     "grams": 200,
+     "linkable": true
+    },
+    {
+     "id": "kanda",
+     "name": "Onion",
+     "grams": 60,
+     "linkable": true
+    },
+    {
+     "id": "tomato",
+     "name": "Tomato",
+     "grams": 50,
+     "linkable": true
+    },
+    {
+     "id": "hirvi-mirchi",
+     "name": "Green chilli",
+     "grams": 6,
+     "linkable": true
+    },
+    {
+     "id": "shengdana-tel",
+     "name": "Groundnut oil",
+     "grams": 15,
+     "linkable": true
+    },
+    {
+     "id": "halad",
+     "name": "Turmeric powder",
+     "grams": 1,
+     "linkable": true
+    },
+    {
+     "id": "lal-tikhat",
+     "name": "Red chilli powder",
+     "grams": 2,
+     "linkable": true
+    },
+    {
+     "id": "kothimbir",
+     "name": "Coriander leaves",
+     "grams": 5,
+     "linkable": true
+    },
+    {
+     "id": "meeth",
+     "name": "Salt",
+     "grams": 3,
+     "linkable": true
+    }
+   ],
+   "search": "Egg bhurji",
+   "image": {
+    "src": "images/anda-bhurji.jpg",
+    "credit": "Surya3944",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Home_made_Egg_Bhurji.jpg"
+   }
+  },
+  {
+   "id": "omelette",
+   "name": "Masala Omelette (2 eggs)",
+   "marathiName": "मसाला ऑम्लेट",
+   "category": "recipes",
+   "subcategory": "Non-veg dishes",
+   "serving": {
+    "label": "1 omelette (125 g)",
+    "grams": 125
+   },
+   "nutrients": {
+    "kcal": 179,
+    "protein": 10.4,
+    "carbs": 2.36,
+    "fat": 14,
+    "fibre": 0.38,
+    "sugar": 1.14,
+    "calcium": 50.7,
+    "iron": 1.55,
+    "magnesium": 12.4,
+    "potassium": 154,
+    "zinc": 1.09,
+    "sodium": 426,
+    "phosphorus": 165,
+    "vitA": 138,
+    "vitC": 7.59,
+    "b1": 0.04,
+    "b2": 0.38,
+    "b3": 0.15,
+    "b6": 0.16,
+    "folate": 42.7,
+    "vitE": 1.96,
+    "vitK": 8.12
+   },
+   "gi": null,
+   "tags": [
+    "non-veg",
+    "high-protein"
+   ],
+   "source": "Computed from ingredients (IFCT 2017 / USDA FDC)",
+   "description": "Two-egg omelette with onion, chilli and coriander.",
+   "batch": {
+    "yieldG": 125,
+    "rawWeightG": 135
+   },
+   "ingredients": [
+    {
+     "id": "whole-egg",
+     "name": "Whole egg",
+     "grams": 100,
+     "linkable": true
+    },
+    {
+     "id": "kanda",
+     "name": "Onion",
+     "grams": 20,
+     "linkable": true
+    },
+    {
+     "id": "hirvi-mirchi",
+     "name": "Green chilli",
+     "grams": 3,
+     "linkable": true
+    },
+    {
+     "id": "kothimbir",
+     "name": "Coriander leaves",
+     "grams": 3,
+     "linkable": true
+    },
+    {
+     "id": "shengdana-tel",
+     "name": "Groundnut oil",
+     "grams": 8,
+     "linkable": true
+    },
+    {
+     "id": "meeth",
+     "name": "Salt",
+     "grams": 1,
+     "linkable": true
+    }
+   ],
+   "search": "Masala omelette",
+   "image": {
+    "src": "images/omelette.jpg",
+    "credit": "SwingingUvula",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Masala_omelette.JPG"
    }
   },
   {

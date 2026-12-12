@@ -1233,10 +1233,10 @@
  },
  "bangda": {
   "file": "bangda.jpg",
-  "title": "File:The Indian Mackerel.jpg",
-  "credit": "Shirs96",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Indian_Mackerel.jpg"
+  "title": "File:Rastrelliger kanagurta India.jpg",
+  "credit": "Kudus Kadharsha, Ponnuvel Mohanchander",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rastrelliger_kanagurta_India.jpg"
  },
  "paplet": {
   "file": "paplet.jpg",
@@ -1275,10 +1275,10 @@
  },
  "mutton": {
   "file": "mutton.jpg",
-  "title": "File:Chicken and Mutton meat.jpg",
-  "credit": "Jiwan JK",
+  "title": "File:Goat meat.jpg",
+  "credit": "Kalungi Nathan",
   "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Chicken_and_Mutton_meat.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Goat_meat.jpg"
  },
  "egg-white": {
   "file": "egg-white.jpg",
@@ -1286,5 +1286,75 @@
   "credit": "Douglas P Perkins",
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_egg_whites.jpg"
+ },
+ "chicken-rassa": {
+  "file": "chicken-rassa.jpg",
+  "title": "File:Gavran Maharashtrian Spicy Chicken Curry.jpg",
+  "credit": "Sharayu Sonawane",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gavran_Maharashtrian_Spicy_Chicken_Curry.jpg"
+ },
+ "bangda-fry": {
+  "file": "bangda-fry.jpg",
+  "title": "File:Bangda Fish Fry.jpg",
+  "credit": "Skasturee",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bangda_Fish_Fry.jpg"
+ },
+ "surmai-fry": {
+  "file": "surmai-fry.jpg",
+  "title": "File:Surmai Fry.jpg",
+  "credit": "Saint235",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Surmai_Fry.jpg"
+ },
+ "malvani-fish-curry": {
+  "file": "malvani-fish-curry.jpg",
+  "title": "File:Fish Curry Rice Thali (22978064120).jpg",
+  "credit": "goanfishcurryrice3",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fish_Curry_Rice_Thali_(22978064120).jpg"
+ },
+ "kolambi-masala": {
+  "file": "kolambi-masala.jpg",
+  "title": "File:Prawns Masala.jpg",
+  "credit": "Aiswaryamenonp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Prawns_Masala.jpg"
+ },
+ "anda-curry": {
+  "file": "anda-curry.jpg",
+  "title": "File:Egg Curry 2022.jpg",
+  "credit": "Yakshitha",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Egg_Curry_2022.jpg"
+ },
+ "anda-bhurji": {
+  "file": "anda-bhurji.jpg",
+  "title": "File:Home made Egg Bhurji.jpg",
+  "credit": "Surya3944",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Home_made_Egg_Bhurji.jpg"
+ },
+ "omelette": {
+  "file": "omelette.jpg",
+  "title": "File:Masala omelette.JPG",
+  "credit": "SwingingUvula",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Masala_omelette.JPG"
+ },
+ "mutton-sukka": {
+  "file": "mutton-sukka.jpg",
+  "title": "File:Dry-Fry Mutton.jpg",
+  "credit": "Krishna Pradhan",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dry-Fry_Mutton.jpg"
+ },
+ "tambda-rassa": {
+  "file": "tambda-rassa.jpg",
+  "title": "File:Mutton Curry 1.jpg",
+  "credit": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mutton_Curry_1.jpg"
  }
 }
